@@ -8,6 +8,7 @@
     <meta name="description" content="Notas detalladas de Beta Development para Rearview.">
     <link rel="icon" type="image/png" href="icon.png">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="site-refresh.css?v=20261026c">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -17,30 +18,16 @@
 </head>
 
 <body class="patch-detail-page">
-    <header id="main-header">
-        <nav class="container">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="isotipo.png" alt="Rearview Isotipo" id="nav-logo">
-                </a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="index.html#universe" data-i18n="nav-universe">Universe</a></li>
-                <li><a href="drivers.html" data-i18n="nav-drivers">Drivers</a></li>
-                <li><a href="patch-notes.html" class="active" data-i18n="nav-patch-notes">Patch Notes</a></li>
-                <li><a href="support.html" data-i18n="nav-support">Support us</a></li>
-                <li class="lang-selector">
-                    <button id="lang-btn" class="lang-btn" aria-label="Change Language">
-                        <i class="fa-solid fa-globe"></i>
-                        <span id="current-lang">EN</span>
-                    </button>
-                    <div id="lang-dropdown" class="lang-dropdown">
-                        <button class="lang-option" data-lang="en">English</button>
-                        <button class="lang-option" data-lang="es">Español</button>
-                        <button class="lang-option" data-lang="ja">日本語</button>
-                    </div>
-                </li>
-                <li><a href="#" class="btn-primary" data-i18n="nav-play">Jugar Ahora</a></li>
+    <header id="main-header" class="site-header">
+        <nav class="container" aria-label="Navegación principal">
+            <a class="site-brand" href="index.html" aria-label="Rearview - inicio"><img src="isotipo.png" alt=""><span>REARVIEW<small>BYTEPUNK STUDIOS</small></span></a>
+            <ul class="nav-links" id="site-navigation">
+                <li><a href="index.html#universe" data-copy="navGame">El juego</a></li>
+                <li><a href="drivers.html" data-copy="navDrivers">Pilotos</a></li>
+                <li><a href="patch-notes.html" data-copy="navNews">Novedades</a></li>
+                <li><a href="support.html" data-copy="navSupport">Apoyar</a></li>
+                <li class="lang-selector"><button id="lang-btn" class="lang-btn" type="button" aria-label="Cambiar idioma" aria-expanded="false"><span id="current-lang">ES</span><span aria-hidden="true">⌄</span></button><div id="lang-dropdown" class="lang-dropdown"><button class="lang-option" data-lang="es">Español</button><button class="lang-option" data-lang="en">English</button><button class="lang-option" data-lang="ja">日本語</button></div></li>
+                <li><a href="download.html" class="btn-primary nav-download" data-copy="navDownload">Descargar</a></li>
             </ul>
         </nav>
     </header>
@@ -116,7 +103,7 @@
                             <li data-i18n="detail-balance-li5">Transiciones mas suaves entre velocidad, frenado y derrapes.</li>
                         </ul>
 
-                        <p data-i18n="detail-balance-p2">El objetivo de estos cambios es que cada enfrentamiento se sienta mas dinamico, competitivo y divertido.</p>
+                        <p data-i18n="detail-balance-p2">El objetivo de estos cambios es que cada enfrentamiento se sienta más fluido y dinámico.</p>
                         <time data-i18n="patch-feature-date">7 de mayo de 2026</time>
                     </section>
 
@@ -182,16 +169,10 @@
         </article>
     </main>
 
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-logo">
-                <img src="logo.png" alt="Rearview Logo">
-            </div>
-            <p data-i18n="footer-copy">&copy; 2025 Rearview Games. Todos los derechos reservados.</p>
-        </div>
-    </footer>
+    <footer class="rv-footer"><div class="rv-container footer-top"><a class="footer-wordmark" href="index.html"><img src="logo.png" alt="Rearview"></a><p data-copy="footerTagline">Combate vehicular por equipos.<br>Hecho por Bytepunk Studios.</p><div class="footer-nav"><a href="drivers.html" data-copy="navDrivers">Pilotos</a><a href="patch-notes.html" data-copy="navNews">Novedades</a><a href="download.html" data-copy="navDownload">Descargar</a><a href="support.html" data-copy="navSupport">Apoyar</a></div><div class="footer-social"><a href="https://discord.gg/JERPPjzKcg" target="_blank" rel="noopener noreferrer">DISCORD ↗</a><a href="https://x.com/RearviewGame" target="_blank" rel="noopener noreferrer">X ↗</a><a href="https://www.youtube.com/@RearviewGame" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a></div></div><div class="rv-container footer-bottom"><span>© 2026 BYTEPUNK STUDIOS</span><span>REARVIEW / <span data-copy="footerBuild">EN DESARROLLO</span></span></div></footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261026c"></script>
+    <script src="site-refresh.js?v=20261026c" defer></script>
 </body>
 
 </html>

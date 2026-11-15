@@ -64,47 +64,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Language Selector Logic ---
     const translations = {
         en: {
-            "nav-universe": "Universe",
-            "nav-drivers": "Drivers",
-            "nav-patch-notes": "Patch Notes",
-            "nav-support": "<i class='fa-solid fa-heart'></i> Support us",
-            "nav-play": "Play Now",
-            "hero-tagline": "ARENA SHOOTER • VEHICULAR COMBAT",
-            "hero-download": "Download Now",
-            "hero-more": "See More",
-            "scroll-hint": "Scroll Down",
-            "spotlight-eyebrow": "Current Season",
-            "spotlight-h2": "Enter the <span class=\"highlight\">Arena</span>",
-            "spotlight-h3": "Ready for Combat",
-            "spotlight-p": "Compete against drivers from around the world in the Rearview closed beta. Choose your driver, dominate the arena, and prove who's in charge.",
-            "spotlight-btn1": "Download Beta",
-            "spotlight-btn2": "Patch Notes",
-            "features-title": "Dominate <span class=\"highlight\">the Arena</span>",
-            "feat1-h3": "Arcade <span>Physics</span>",
-            "feat1-p": "Drive on the edge with instant controls, exaggerated drifts, and combat that is easy to learn but hard to master.",
-            "feat2-h3": "Frenetic <span>Matches</span>",
-            "feat2-p": "Every match mixes speed, collisions, and fast decisions to keep the action burning hot.",
-            "feat3-h3": "Charismatic <span>Characters</span>",
-            "feat3-p": "Choose drivers with distinct personalities, recognizable styles, and an attitude ready to ignite the arena.",
-            "badge-factions": "Factions",
-            "factions-h2": "Join a <span class=\"highlight\">Faction</span>",
-            "factions-h3": "Choose Your Side",
-            "factions-p": "Align with one of three elite combat factions. Each team offers unique advantages, exclusive vehicle skins, and special abilities. Compete for dominance and prove your faction's superiority on the leaderboards.",
-            "factions-btn": "EXPLORE FACTIONS",
-            "badge-drivers": "Drivers",
-            "drivers-h2": "Meet Your <span class=\"highlight\">Drivers</span>",
-            "drivers-h3": "Every Driver Has a Story",
-            "drivers-p": "Choose from a diverse roster of skilled drivers, each with unique personalities, backgrounds, and special combat techniques. Master their abilities and dominate the competition with style.",
-            "drivers-btn": "VIEW ALL DRIVERS",
-            "badge-maps": "Arenas",
-            "maps-h2": "Dive into the <span class=\"highlight\">Arenas</span>",
-            "maps-h3": "Combat Across the World",
-            "maps-p": "Every arena is a battleground designed to test your creativity and skill. From neon-lit cityscapes to treacherous mountain passes, each map offers unique challenges and spectacular moments you'll never forget.",
-            "maps-btn": "SEE ALL MAPS",
             "patch-eyebrow": "Updates",
-            "latest-patch-title": "Latest <span class=\"highlight\">Notes</span>",
             "patch-title": "Patch <span class=\"highlight\">Notes</span>",
-            "patch-view-all": "View all",
             "patch-back-home": "Back home",
             "patch-feature-type": "BETA DEVELOPMENT",
             "patch-feature-title": "The beta keeps growing",
@@ -127,21 +88,9 @@ document.addEventListener('DOMContentLoaded', () => {
             "patch-card4-title": "Makoto joins the game",
             "patch-card4-copy": "Visual improvements, driver optimization, and Makoto, the first motorcycle available.",
             "patch-card4-date": "May 7, 2026",
-            "patch-card5-type": "Vehicles",
-            "patch-card5-title": "Light chassis upgrades",
-            "patch-card5-copy": "We increased aerial stability and reduced speed loss after landing.",
-            "patch-card5-date": "April 4, 2026",
-            "patch-card6-type": "Quality of life",
-            "patch-card6-title": "Clearer combat readability",
-            "patch-card6-copy": "New visual alerts help identify attacks, assists, and active objectives.",
-            "patch-card6-date": "March 28, 2026",
-            "cta-h2": "Ready for the challenge?",
-            "cta-p": "Join thousands of drivers and prove who is the king of the arena.",
-            "cta-btn": "Join the Beta",
-            "footer-copy": "&copy; 2025 Rearview Games. All rights reserved.",
             "label-related": "RELATED DRIVERS",
             "drivers-title": "SELECT YOUR <span class=\"highlight\">DRIVER</span>",
-            "drivers-subtitle": "THE ASPHALT AWAITS YOUR LEGACY",
+            "drivers-subtitle": "MEET THE DRIVERS OF REARVIEW",
             "filter-btn": "FILTER",
             "filter-role": "BY ROLE",
             "filter-az": "A-Z",
@@ -150,7 +99,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "label-role": "ROLE:",
             "label-origin": "ORIGIN:",
             "label-stats": "DRIVER STATS",
-            "btn-view-vehicle": "VIEW VEHICLE",
             "detail-back": "Patch notes",
             "detail-hero-title": "The beta keeps growing",
             "detail-hero-copy": "The beta keeps growing and evolving with new mechanics, gameplay improvements, and a lot of new content.",
@@ -181,7 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "detail-balance-li3": "Stability tuning during impacts and collisions.",
             "detail-balance-li4": "Greater vehicle control during intense combat situations.",
             "detail-balance-li5": "Smoother transitions between speed, braking, and drifting.",
-            "detail-balance-p2": "The goal is to make every fight feel more dynamic, competitive, and fun.",
+            "detail-balance-p2": "The goal is to make every encounter feel smoother and more dynamic.",
             "detail-abilities-p1": "Mini Abilities arrive as a system designed to add more strategic variety to every match.",
             "detail-abilities-p2": "Before the match starts, each player can now choose between two special abilities capable of changing the outcome of a fight depending on the situation.",
             "detail-shock-p": "A short-range electric discharge that temporarily paralyzes nearby enemies, reducing their mobility and leaving them vulnerable for a few seconds.",
@@ -209,54 +157,11 @@ document.addEventListener('DOMContentLoaded', () => {
             "support-title": "SUPPORT THE <span class=\"highlight\">PROJECT</span>",
             "support-subtitle": "HELP US GROW AND IMPROVE THE GAME",
             "support-p1": "Rearview is a project driven by passion. Your contributions directly help us maintain high-performance servers, improve gameplay mechanics, and develop new content for our community.",
-            "support-btn": "Buy us a Ko-fi",
-            "download-title": "READY TO <span class=\"highlight\">DRIVE?</span>",
-            "download-p": "Get the Bytepunk Client and join the Closed Beta. NovaTerra awaits its next champion.",
-            "download-btn-text": "Download Bytepunk Client",
-            "download-status-msg": "Your download will start in a few seconds..."
+            "support-btn": "Donate with PayPal",
         },
         es: {
-            "nav-universe": "Universo",
-            "nav-drivers": "Pilotos",
-            "nav-patch-notes": "Notas del Parche",
-            "nav-support": "<i class='fa-solid fa-heart'></i> Apóyanos",
-            "nav-play": "Jugar Ahora",
-            "hero-tagline": "ARENA SHOOTER • COMBATE VEHICULAR",
-            "hero-download": "Descargar Ahora",
-            "hero-more": "Ver Más",
-            "scroll-hint": "Desplázate",
-            "spotlight-eyebrow": "Temporada Actual",
-            "spotlight-h2": "Entra en la <span class=\"highlight\">Arena</span>",
-            "spotlight-h3": "Listo para el Combate",
-            "spotlight-p": "Compite contra pilotos de todo el mundo en la beta cerrada de Rearview. Elige tu piloto, domina la arena y demuestra quién manda.",
-            "spotlight-btn1": "Descargar Beta",
-            "spotlight-btn2": "Notas del Parche",
-            "features-title": "Domina <span class=\"highlight\">la Arena</span>",
-            "feat1-h3": "Fisica <span>Arcade</span>",
-            "feat1-p": "Conduce al limite con controles inmediatos, derrapes exagerados y combates faciles de aprender pero dificiles de dominar.",
-            "feat2-h3": "Partidas <span>Freneticas</span>",
-            "feat2-p": "Cada combate mezcla velocidad, choques y decisiones rapidas para mantener la accion siempre al rojo vivo.",
-            "feat3-h3": "Personajes <span>Carismaticos</span>",
-            "feat3-p": "Elige pilotos con personalidad propia, estilos reconocibles y una actitud lista para encender la arena.",
-            "badge-factions": "Facciones",
-            "factions-h2": "Únete a una <span class=\"highlight\">Facción</span>",
-            "factions-h3": "Elige Tu Bando",
-            "factions-p": "Alíate con una de las tres facciones de combate. Cada equipo ofrece ventajas únicas, diseños de vehículos exclusivos y habilidades especiales. Compite por el dominio y demuestra la superioridad de tu facción.",
-            "factions-btn": "EXPLORAR FACCIONES",
-            "badge-drivers": "Pilotos",
-            "drivers-h2": "Conoce a tus <span class=\"highlight\">Pilotos</span>",
-            "drivers-h3": "Cada Piloto Tiene una Historia",
-            "drivers-p": "Elige entre un elenco diverso de pilotos experimentados, cada uno con personalidades, orígenes y técnicas de combate únicas. Domina sus habilidades y vence a la competencia con estilo.",
-            "drivers-btn": "VER TODOS LOS PILOTOS",
-            "badge-maps": "Arenas",
-            "maps-h2": "Sumérgete en las <span class=\"highlight\">Arenas</span>",
-            "maps-h3": "Combate por todo el Mundo",
-            "maps-p": "Cada arena es un campo de batalla diseñado para poner a prueba tu creatividad y destreza. Desde ciudades con luces de neón hasta peligrosos pasos de montaña, cada mapa ofrece desafíos únicos.",
-            "maps-btn": "VER TODOS LOS MAPAS",
             "patch-eyebrow": "Actualizaciones",
-            "latest-patch-title": "Últimas <span class=\"highlight\">Notas</span>",
             "patch-title": "Notas de <span class=\"highlight\">Parche</span>",
-            "patch-view-all": "Ver todas",
             "patch-back-home": "Volver al inicio",
             "patch-feature-type": "BETA DEVELOPMENT",
             "patch-feature-title": "La beta sigue creciendo",
@@ -279,21 +184,9 @@ document.addEventListener('DOMContentLoaded', () => {
             "patch-card4-title": "Makoto llega al juego",
             "patch-card4-copy": "Mejoras visuales, optimizacion de pilotos y Makoto, la primera motocicleta disponible.",
             "patch-card4-date": "7 de mayo de 2026",
-            "patch-card5-type": "Vehículos",
-            "patch-card5-title": "Mejoras al chasis ligero",
-            "patch-card5-copy": "Aumentamos estabilidad aérea y reducimos la pérdida de velocidad al aterrizar.",
-            "patch-card5-date": "4 de abril de 2026",
-            "patch-card6-type": "Calidad de vida",
-            "patch-card6-title": "Lectura más clara del combate",
-            "patch-card6-copy": "Nuevos avisos visuales ayudan a identificar ataques, asistencias y objetivos activos.",
-            "patch-card6-date": "28 de marzo de 2026",
-            "cta-h2": "¿Listo para el desafío?",
-            "cta-p": "Únete a miles de pilotos y demuestra quién es el rey de la arena.",
-            "cta-btn": "Únete a la Beta",
-            "footer-copy": "&copy; 2025 Rearview Games. Todos los derechos reservados.",
             "label-related": "DRIVERS RELACIONADOS",
             "drivers-title": "SELECCIONA TU <span class=\"highlight\">PILOTO</span>",
-            "drivers-subtitle": "EL ASFALTO ESPERA TU LEGADO",
+            "drivers-subtitle": "CONOCE A LOS PILOTOS DE REARVIEW",
             "filter-btn": "FILTRAR",
             "filter-role": "POR ROL",
             "filter-az": "A-Z",
@@ -302,7 +195,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "label-role": "ROL:",
             "label-origin": "ORIGEN:",
             "label-stats": "ESTADÍSTICAS",
-            "btn-view-vehicle": "VER VEHÍCULO",
             "detail-back": "Notas de parche",
             "detail-hero-title": "La beta sigue creciendo",
             "detail-hero-copy": "La beta sigue creciendo y evolucionando con nuevas mecanicas, mejoras jugables y muchisimo contenido nuevo.",
@@ -333,7 +225,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "detail-balance-li3": "Ajustes de estabilidad durante impactos y colisiones.",
             "detail-balance-li4": "Mayor control del vehiculo en situaciones de combate intenso.",
             "detail-balance-li5": "Transiciones mas suaves entre velocidad, frenado y derrapes.",
-            "detail-balance-p2": "El objetivo de estos cambios es que cada enfrentamiento se sienta mas dinamico, competitivo y divertido.",
+            "detail-balance-p2": "El objetivo es que cada enfrentamiento se sienta más fluido y dinámico.",
             "detail-abilities-p1": "Llegan las nuevas Mini Habilidades, un sistema pensado para agregar mas variedad estrategica a cada partida.",
             "detail-abilities-p2": "Ahora, antes de comenzar, cada jugador podra elegir entre dos habilidades especiales capaces de cambiar completamente el resultado de un combate dependiendo de la situacion.",
             "detail-shock-p": "Una descarga electrica de corto alcance que paraliza temporalmente a los enemigos cercanos, reduciendo su movilidad y dejandolos vulnerables durante unos segundos.",
@@ -361,54 +253,11 @@ document.addEventListener('DOMContentLoaded', () => {
             "support-title": "APOYA EL <span class=\"highlight\">PROYECTO</span>",
             "support-subtitle": "AYÚDANOS A CRECER Y MEJORAR EL JUEGO",
             "support-p1": "Rearview es un proyecto impulsado por la pasión. Tus contribuciones nos ayudan directamente a mantener servidores de alto rendimiento, mejorar las mecánicas de juego y desarrollar nuevo contenido para nuestra comunidad.",
-            "support-btn": "Apóyanos en Ko-fi",
-            "download-title": "¿LISTO PARA <span class=\"highlight\">CONDUCIR?</span>",
-            "download-p": "Obtén el Cliente Bytepunk y únete a la Beta Cerrada. NovaTerra espera a su próximo campeón.",
-            "download-btn-text": "Download Bytepunk Client",
-            "download-status-msg": "La descarga iniciará en unos segundos..."
+            "support-btn": "Dona con PayPal",
         },
         ja: {
-            "nav-universe": "ユニバース",
-            "nav-drivers": "ドライバー",
-            "nav-patch-notes": "パッチノート",
-            "nav-support": "<i class='fa-solid fa-heart'></i> サポート",
-            "nav-play": "今すぐプレイ",
-            "hero-tagline": "アリーナシューター • 車両戦闘",
-            "hero-download": "今すぐダウンロード",
-            "hero-more": "詳細を見る",
-            "scroll-hint": "スクロール",
-            "spotlight-eyebrow": "現在のシーズン",
-            "spotlight-h2": "<span class=\"highlight\">アリーナ</span>へ参戦せよ",
-            "spotlight-h3": "戦闘準備完了",
-            "spotlight-p": "Rearviewクローズドベータで世界中のパイロットと競い合え。パイロットを選び、アリーナを支配し、誰がリーダーであるかを証明せよ。",
-            "spotlight-btn1": "ベータをダウンロード",
-            "spotlight-btn2": "パッチノート",
-            "features-title": "<span class=\"highlight\">アリーナ</span>を制覇せよ",
-            "feat1-h3": "アーケード <span>物理演算</span>",
-            "feat1-p": "限界まで走り抜け。直感的な操作、ダイナミックなドリフト、初心者でも覚えやすく、極めるのは難しいバトル。",
-            "feat2-h3": "熱狂的な <span>マッチ</span>",
-            "feat2-p": "すべてのマッチがスピード、衝突、そして素早い決断の連続。アクションの熱気が途切れることはない。",
-            "feat3-h3": "個性豊かな <span>キャラクター</span>",
-            "feat3-p": "独自の性格、特徴的なスタイル、そしてアリーナを沸かせる熱い志を持ったパイロットたちを選べ。",
-            "badge-factions": "派閥",
-            "factions-h2": "<span class=\"highlight\">派閥</span>に参加せよ",
-            "factions-h3": "自分の陣営を選べ",
-            "factions-p": "3つのエリート戦闘派閥のいずれかと提携せよ。各チームは独自の利点、限定車両スキン、特殊能力を提供。支配権を争い、リーダーボードで派閥の優位性を証明せよ。",
-            "factions-btn": "派閥を探索する",
-            "badge-drivers": "パイロット",
-            "drivers-h2": "<span class=\"highlight\">パイロット</span>紹介",
-            "drivers-h3": "すべてのパイロットには物語がある",
-            "drivers-p": "独自の性格、背景、特殊な戦闘テクニックを持つ多様な熟練パイロットから選べ。彼らの能力をマスターし、スタイリッシュに競争を支配せよ。",
-            "drivers-btn": "すべてのパイロットを見る",
-            "badge-maps": "アリーナ",
-            "maps-h2": "<span class=\"highlight\">アリーナ</span>を走破せよ",
-            "maps-h3": "世界中を駆け巡るバトル",
-            "maps-p": "すべてのアリーナは、君の創造性とスキルを試す戦場だ。ネオン輝く街並みから険しい峠まで、各マップは忘れられないユニークな挑戦と壮大な瞬間を提供する。",
-            "maps-btn": "すべてのマップを見る",
             "patch-eyebrow": "アップデート",
-            "latest-patch-title": "最新の <span class=\"highlight\">ノート</span>",
             "patch-title": "パッチ <span class=\"highlight\">ノート</span>",
-            "patch-view-all": "すべて見る",
             "patch-back-home": "ホームに戻る",
             "patch-feature-type": "BETA DEVELOPMENT",
             "patch-feature-title": "進化し続けるベータ",
@@ -431,21 +280,9 @@ document.addEventListener('DOMContentLoaded', () => {
             "patch-card4-title": "Makotoが参戦",
             "patch-card4-copy": "ビジュアルの改善、パイロットの最適化、刻々と変化する環境に応じたMakotoの初登場。",
             "patch-card4-date": "2026年5月7日",
-            "patch-card5-type": "車両",
-            "patch-card5-title": "軽量シャシーのアップグレード",
-            "patch-card5-copy": "空中安定性を向上させ、着地後の速度低下を軽減しました。",
-            "patch-card5-date": "2026年4月4日",
-            "patch-card6-type": "クオリティ・オブ・ライフ",
-            "patch-card6-title": "戦闘の視認性を向上",
-            "patch-card6-copy": "攻撃、アシスト、アクティブな目標を識別しやすくする新しい視覚アラート。",
-            "patch-card6-date": "2026年3月28日",
-            "cta-h2": "挑戦する準備はできているか？",
-            "cta-p": "何千人ものパイロットと一緒に、誰がアリーナの王であるかを証明せよ。",
-            "cta-btn": "ベータに参加する",
-            "footer-copy": "&copy; 2025 Rearview Games. All rights reserved.",
             "label-related": "関連ドライバー",
             "drivers-title": "<span class=\"highlight\">ドライバー</span>を選択せよ",
-            "drivers-subtitle": "アスファルトが君の伝説を待っている",
+            "drivers-subtitle": "REARVIEWのドライバーを知ろう",
             "filter-btn": "フィルター",
             "filter-role": "ロール別",
             "filter-az": "A-Z順",
@@ -454,7 +291,6 @@ document.addEventListener('DOMContentLoaded', () => {
             "label-role": "ロール:",
             "label-origin": "出身:",
             "label-stats": "ドライバーステータス",
-            "btn-view-vehicle": "車両を見る",
             "detail-back": "パッチノート",
             "detail-hero-title": "進化し続けるベータ",
             "detail-hero-copy": "ベータは新しいメカニクス、ゲームプレイの改善、そして多くの新しいコンテンツとともに成長し、進化し続けています。",
@@ -485,7 +321,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "detail-balance-li3": "衝撃や衝突時の安定性調整。",
             "detail-balance-li4": "激しい戦闘状況での車両制御性の向上。",
             "detail-balance-li5": "スピード、ブレーキ、ドリフト間のよりスムーズな遷移。",
-            "detail-balance-p2": "目標は、すべての戦闘をよりダイナミックで競争力のある、楽しいものにすることです。",
+            "detail-balance-p2": "すべての戦闘をよりスムーズでダイナミックにすることが目標です。",
             "detail-abilities-p1": "ミニアビリティは、各マッチに戦略的多様性を加えるために設計されたシステムとして登場します。",
             "detail-abilities-p2": "マッチ開始前に、プレイヤーは状況に応じて戦闘の結果を変えることができる2つの特殊能力から1つを選択できるようになります。",
             "detail-shock-p": "近くの敵を一時的に麻痺させ、機動性を低下させて数秒間無防備にする近距離放電。",
@@ -511,13 +347,9 @@ document.addEventListener('DOMContentLoaded', () => {
             "detail-makoto-li4": "直接戦闘における高いリスク。",
             "detail-vehicles-p2": "オートバイの登場は、将来のメカニクスやプレイスタイルの新しい可能性を切り開きます。",
             "support-title": "プロジェクトを<span class=\"highlight\">サポート</span>する",
-            "support-subtitle": "アリーナの成長と改善にご協力ください",
+            "support-subtitle": "ゲームの成長と改善にご協力ください",
             "support-p1": "Rearviewは情熱によって推進されているプロジェクトです。皆様のご寄付は、高性能サーバーの維持、ゲームプレイメカニクスの向上、およびコミュニティ向けの新しいコンテンツの開発に直接役立てられます。",
-            "support-btn": "Ko-fiでサポートする",
-            "download-title": "運転する準備は <span class=\"highlight\">できていますか？</span>",
-            "download-p": "Bytepunkクライアントを入手してクローズドベータに参加しましょう。ネオテラは次のチャンピオンを待っています。",
-            "download-btn-text": "Download Bytepunk Client",
-            "download-status-msg": "数秒以内にダウンロードが開始されます..."
+            "support-btn": "PayPalで寄付する",
         }
     };
 
@@ -741,6 +573,17 @@ document.addEventListener('DOMContentLoaded', () => {
         window.location.href = patchItem.dataset.patchUrl;
     });
 
+    document.querySelectorAll('[data-patch-url]').forEach(item => {
+        item.setAttribute('role', 'link');
+        item.tabIndex = 0;
+        item.addEventListener('keydown', event => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                window.location.href = item.dataset.patchUrl;
+            }
+        });
+    });
+
     langOptions.forEach(option => {
         option.addEventListener('click', () => {
             const lang = option.getAttribute('data-lang');
@@ -781,7 +624,7 @@ document.addEventListener('DOMContentLoaded', () => {
             originCode: "",
             bio: "Born in the industrial ruins of NovaTerra, Rylan is a rebel forged among scrap metal and illegal circuits. His life is a frantic race to discover the fate of his parents, who vanished under the shadow of Black Dawn. A clandestine runner and demolition derby pilot, he drives a machine reconstructed from stolen parts—a symbol of resistance roaring against the darkness.",
             bio_es: "Nacido en las ruinas industriales de NovaTerra, Rylan es un rebelde forjado entre chatarra y circuitos ilegales. Su vida es una carrera frenética por descubrir el destino de sus padres, desaparecidos bajo la sombra de Black Dawn. Como corredor clandestino y piloto de demolición, conduce una máquina reconstruida con piezas robadas: un símbolo de resistencia que ruge contra la oscuridad.",
-            bio_ja: "計算された攻撃性でアリーナを支配する元ストリートファイター。対戦相手を置き去りにするハイリスク・ハイリターンの戦闘スタイルで知られる。",
+            bio_ja: "NovaTerraの工業地帯で育った反乱者ライランは、Black Dawnの影で失踪した両親の行方を探している。盗んだ部品から組み上げた車は、彼の抵抗の象徴だ。",
             stats: { speed: 95, defense: 40, utility: 60 },
             image: "Breakwayprofile.png",
             related: ['sneaky']
@@ -794,7 +637,7 @@ document.addEventListener('DOMContentLoaded', () => {
             originCode: "no",
             bio: "Exiled to NovaTerra as a child, Astrid grew up in the shadow of a past she never understood. Her only link to her family was a vintage Corvette Stingray her father taught her to rebuild. After his mysterious disappearance—linked to Black Dawn—she accidentally activated a biomechanical parasite that fused with her spine. Now, with the power of invisibility, she hunts the organization that stole her world.",
             bio_es: "Exiliada a NovaTerra siendo niña, Astrid creció bajo la sombra de un pasado que nunca comprendió. Su único vínculo familiar era un Corvette Stingray que su padre le enseñó a reconstruir. Tras su misteriosa desaparición vinculada a Black Dawn, activó por error un parásito biomecánico que se fundió con su médula. Ahora, con el poder de la invisibilidad, caza a la organización que le arrebató su mundo.",
-            bio_ja: "隠密と精密のマスター。アリーナの死角を利用して瞬時にライバルを追い抜き、予期せぬ瞬間に攻撃を仕掛ける。",
+            bio_ja: "幼い頃にNovaTerraへ追放されたアストリッドは、父の失踪後、脊髄に融合する生体機械寄生体を起動してしまう。透明になる力を得た彼女は、Black Dawnを追う。",
             stats: { speed: 90, defense: 30, utility: 80 },
             image: "Sneakyprofile.png",
             related: ['breakway', 'welfare']
@@ -808,7 +651,7 @@ document.addEventListener('DOMContentLoaded', () => {
             originCode: "nl",
             bio: "Leader of 'The Stompers', Roel commands a band of urban mercenaries hiding their criminality behind security contracts. He embodies the classic rugged biker, but his mount is an engineering aberration: a militarized Front-End Loader. After a brutal betrayal, he turned his beast of steel into an extension of his fury. They say the loader's bucket 'speaks' through the crushed metal of those who sold secrets to Black Dawn.",
             bio_es: "Líder de 'Los Stompers', Roel comanda una banda de mercenarios urbanos que ocultan su criminalidad tras contratos de seguridad. Encarna al rudo motorista clásico, pero su montura es una aberración de ingeniería: un Front-End Loader militarizado. Tras una traición, convirtió a su bestia de acero en una extensión de su furia. Dicen que la pala de su cargadora 'habla' a través del metal retorcido de quienes vendieron secretos a Black Dawn.",
-            bio_ja: "破壊のために再プログラムされた重量級の自律型運搬機。スピードの欠如を、圧倒的で止められない耐久性で補っている。",
+            bio_ja: "都市の傭兵団ストンパーズを率いるロエルは、軍用に改造したフロントエンドローダーを操る。裏切りを経て、彼の鋼鉄の重機は怒りの化身となった。",
             stats: { speed: 50, defense: 98, utility: 40 },
             image: "Deadloaderprofile.png",
             related: ['sprayer', 'breakway']
@@ -822,7 +665,7 @@ document.addEventListener('DOMContentLoaded', () => {
             originCode: "co",
             bio: "Hired by Black Dawn to escort high-value Aureon shipments, Isabel is a Cybrid: an illegal fusion of flesh and metal. Capable of transforming her arms into living weapons, her true power is unleashed behind the wheel of her militarized Semi Truck. Thanks to her implants, she can physically integrate with the vehicle, becoming an impenetrable iron titan. She doesn't just drive a war machine; she IS the machine.",
             bio_es: "Contratada por Black Dawn para escoltar cargamentos de Aureon, Isabel es una Cybrid: una fusión ilegal de carne y metal. Capaz de transformar sus brazos en armas vivas, su verdadera potencia se desata al volante de su Semi Truck militarizado. Gracias a sus implantes, puede integrarse físicamente con el vehículo, convirtiéndose en un titán de hierro impenetrable. Ella no conduce una máquina de guerra; ella ES la máquina.",
-            bio_ja: "アリーナ上の不滅の力。マーカスは強化されたシャシーを使用して封鎖を突き破り、チームのために道を切り開く。",
+            bio_ja: "Black DawnのAureon輸送を護衛するイザベルは、肉体と機械が融合したサイブリッド。軍用セミトラックと一体化し、鉄の巨人となる。",
             stats: { speed: 60, defense: 90, utility: 50 },
             image: "Juggernautprofile.png",
             related: ['deadloader', 'sneaky', 'breakway']
@@ -836,7 +679,7 @@ document.addEventListener('DOMContentLoaded', () => {
             originCode: "ch",
             bio: "The most sadistic face of Black Dawn. Agent Sprayer is a military scientist whose cruelty is matched only by his genius. To him, life is a simple variable; his labs are graveyards for forbidden experiments. He drives a Porsche Carrera GT—the 'widowmaker'—modified with biotechnical injection systems and chemical weaponry. In his world, medicine doesn't heal: it only perfects destruction.",
             bio_es: "El rostro más sádico de Black Dawn. El Agente Sprayer es un científico militar cuya crueldad solo es igualada por su genio. Para él, la vida es una simple variable; sus laboratorios son cementerios de experimentos prohibidos. Conduce un Porsche Carrera GT —el 'asesino'— modificado con sistemas de inyección biotécnica y armamento químico. En su mundo, la medicina no cura: solo perfecciona la destrucción.",
-            bio_ja: "実験的なナノテクノロジーを使用して、移動中に味方を修理する。彼女の車両は、後に続くチームメイトを回復させる修復粒子の跡を残す。",
+            bio_ja: "Black Dawnの軍事科学者ハンスは、禁じられた実験に没頭する。生体技術の注入装置と化学兵器を備えたポルシェ・カレラGTを操る。",
             stats: { speed: 70, defense: 60, utility: 95 },
             image: "Sprayerprofile.png",
             related: ['breakway', 'sneaky', 'deadloader', 'juggernaut', 'welfare']
@@ -850,7 +693,7 @@ document.addEventListener('DOMContentLoaded', () => {
             originCode: "sg",
             bio: "A reformed Black Dawn agent who abandoned the organization after awakening to the horror of her crimes. She transformed from a cold figure into a compassionate healer. Using Aureon-based technology, she modified a vintage Cadillac into a mobile sanctuary capable of repairing metal and accelerating biological healing. Now she travels the roads as a beacon of hope, hiding from the shadow that still hunts her.",
             bio_es: "Ex-agente de Black Dawn que abandonó la organización tras despertar ante el horror de sus crímenes. Se transformó en una sanadora compasiva, modificando un Cadillac antiguo con tecnología basada en Aureon para crear un santuario móvil capaz de reparar metal y sanar heridas. Ahora recorre las carreteras como un faro de esperanza, ocultándose de la sombra que aún la persigue.",
-            bio_ja: "アリーナを負傷者待機所に変えたコンバットメディック。高速衝突時の防御シールドと緊急修理を専門としている。",
+            bio_ja: "元Black Dawnのエージェント、ユン・ミンは組織を離れ、人々を癒やす道を選んだ。Aureon技術で改造したキャデラックとともに、追跡を逃れながら旅を続ける。",
             stats: { speed: 65, defense: 70, utility: 85 },
             image: "Welfareprofile.png",
             related: ['sneaky']
@@ -859,6 +702,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const overlay = document.getElementById('driver-overlay');
     const closeBtn = document.querySelector('.close-overlay-btn');
+    let previousFocus = null;
+    if (overlay) overlay.setAttribute('aria-hidden', 'true');
 
     // UI Elements
     const oName = document.getElementById('overlay-name');
@@ -876,6 +721,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function openOverlay(driverKey) {
         const data = driversData[driverKey];
         if (!data) return;
+        if (!overlay.classList.contains('active')) previousFocus = document.activeElement;
 
         // Populate Data
         oName.textContent = data.alias;
@@ -902,7 +748,8 @@ document.addEventListener('DOMContentLoaded', () => {
             data.related.forEach(relKey => {
                 const relData = driversData[relKey];
                 if (relData) {
-                    const item = document.createElement('div');
+                    const item = document.createElement('button');
+                    item.type = 'button';
                     item.className = 'related-item';
                     item.innerHTML = `
                         <div class="related-circle">
@@ -926,6 +773,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Show Overlay
         overlay.classList.add('active');
+        overlay.setAttribute('aria-hidden', 'false');
+        if (closeBtn) closeBtn.focus();
         document.body.style.overflow = 'hidden'; // Prevent scrolling
 
         // Animate Bars
@@ -937,7 +786,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function closeOverlay() {
-        if (overlay) overlay.classList.remove('active');
+        if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus();
+        if (overlay) { overlay.classList.remove('active'); overlay.setAttribute('aria-hidden', 'true'); }
         document.body.style.overflow = '';
     }
 
@@ -965,6 +815,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Close on click outside content
     if (overlay) {
+        overlay.addEventListener('keydown', (event) => {
+            if (event.key !== 'Tab') return;
+            const focusable = Array.from(overlay.querySelectorAll('button, a[href], [tabindex]:not([tabindex="-1"])')).filter(el => !el.disabled);
+            if (!focusable.length) return;
+            const first = focusable[0], last = focusable[focusable.length - 1];
+            if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+            else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+        });
         overlay.addEventListener('click', (e) => {
             if (e.target === overlay) closeOverlay();
         });

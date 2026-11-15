@@ -50,14 +50,14 @@
       "date": "7 de mayo de 2026",
       "date_en": "May 7, 2026",
       "date_ja": "2026年5月7日",
-      "image": "https://bytepunkstudios.github.io/play-rearview/drivers.png",
+      "image": "https://bytepunkstudios.github.io/play-rearview/factions.png",
       "url": "patch-beta-development.html#balance",
       "summary": "Mejoras de conduccion, respuesta, estabilidad y control durante situaciones de combate intenso.",
       "summary_en": "Driving, response, stability, and control improvements during intense combat situations.",
       "summary_ja": "激しい戦闘状況下でのドライビング、レスポンス、安定性、および制御の改善。",
-      "body": "Realizamos multiples mejoras en la conduccion y respuesta de los vehiculos para lograr una experiencia mucho mas fluida, rapida y satisfactoria.\n\nCambios principales\n\n- Mejor respuesta en curvas cerradas.\n- Sensacion de aceleracion mas natural.\n- Ajustes de estabilidad durante impactos y colisiones.\n- Mayor control del vehiculo en situaciones de combate intenso.\n- Transiciones mas suaves entre velocidad, frenado y derrapes.\n\nEl objetivo de estos cambios es que cada enfrentamiento se sienta mas dinamico, competitivo y divertido.",
-      "body_en": "We made multiple improvements to vehicle handling and response to create a smoother, faster, and more satisfying experience.\n\nMain changes\n\n- Better response in tight turns.\n- More natural acceleration feel.\n- Stability tuning during impacts and collisions.\n- Greater control during intense combat situations.\n- Smoother transitions between speed, braking, and drifting.\n\nThe goal is to make every fight feel more dynamic, competitive, and fun.",
-      "body_ja": "車両のハンドリングとレスポンスに複数の改善を加え、よりスムーズで速く、満足度の高い体験を実現しました。\n\n主な変更点\n\n- 急カーブでのレスポンス向上。\n- より自然な加速感。\n- 衝撃や衝突時の安定性調整。\n- 激しい戦闘状況での車両制御性の向上。\n- スピード、ブレーキ、ドリフト間のよりスムーズな遷移。\n\n目標は、すべての戦闘をよりダイナミックで競争力のある、楽しいものにすることです。"
+      "body": "Realizamos multiples mejoras en la conduccion y respuesta de los vehiculos para lograr una experiencia mucho mas fluida, rapida y satisfactoria.\n\nCambios principales\n\n- Mejor respuesta en curvas cerradas.\n- Sensacion de aceleracion mas natural.\n- Ajustes de estabilidad durante impactos y colisiones.\n- Mayor control del vehiculo en situaciones de combate intenso.\n- Transiciones mas suaves entre velocidad, frenado y derrapes.\n\nEl objetivo de estos cambios es que cada enfrentamiento se sienta más fluido y dinámico.",
+      "body_en": "We made multiple improvements to vehicle handling and response to create a smoother, faster, and more satisfying experience.\n\nMain changes\n\n- Better response in tight turns.\n- More natural acceleration feel.\n- Stability tuning during impacts and collisions.\n- Greater control during intense combat situations.\n- Smoother transitions between speed, braking, and drifting.\n\nThe goal is to make every fight feel smoother and more dynamic.",
+      "body_ja": "車両のハンドリングとレスポンスに複数の改善を加え、よりスムーズで速く、満足度の高い体験を実現しました。\n\n主な変更点\n\n- 急カーブでのレスポンス向上。\n- より自然な加速感。\n- 衝撃や衝突時の安定性調整。\n- 激しい戦闘状況での車両制御性の向上。\n- スピード、ブレーキ、ドリフト間のよりスムーズな遷移。\n\nすべての戦闘をよりスムーズでダイナミックにすることが目標です。"
     },
     {
       "type": "Sistema",
@@ -88,7 +88,7 @@
       "date": "7 de mayo de 2026",
       "date_en": "May 7, 2026",
       "date_ja": "2026年5月7日",
-      "image": "https://bytepunkstudios.github.io/play-rearview/vehicle_template.png",
+      "image": "https://bytepunkstudios.github.io/play-rearview/action.png",
       "url": "patch-beta-development.html#vehiculos",
       "summary": "Mejoras visuales, optimizacion de pilotos y Makoto, la primera motocicleta disponible.",
       "summary_en": "Visual improvements, driver optimization, and Makoto, the first motorcycle available.",

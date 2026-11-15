@@ -2,12 +2,14 @@
 <html lang="es">
 
 <head>
+    <!-- TEMP: pilotos ocultos momentáneamente --><script>location.replace("index.html");</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Drivers | Rearview - Arena Shooter</title>
-    <meta name="description" content="Choose your driver. Dominate the arena.">
+    <title>Pilotos | Rearview</title>
+    <meta name="description" content="Conoce a los pilotos de Rearview y sus historias.">
     <link rel="icon" type="image/png" href="icon.png">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="site-refresh.css?v=20261026c">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -18,30 +20,16 @@
 </head>
 
 <body class="drivers-page">
-    <header id="main-header">
-        <nav class="container">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="isotipo.png" alt="Rearview Isotipo" id="nav-logo">
-                </a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="index.html#universe" data-i18n="nav-universe">Universe</a></li>
-                <li><a href="#" class="active" data-i18n="nav-drivers">Drivers</a></li>
-                <li><a href="patch-notes.html" data-i18n="nav-patch-notes">Patch Notes</a></li>
-                <li><a href="support.html" data-i18n="nav-support">Support us</a></li>
-                <li class="lang-selector">
-                    <button id="lang-btn" class="lang-btn" aria-label="Change Language">
-                        <i class="fa-solid fa-globe"></i>
-                        <span id="current-lang">EN</span>
-                    </button>
-                    <div id="lang-dropdown" class="lang-dropdown">
-                        <button class="lang-option" data-lang="en">English</button>
-                        <button class="lang-option" data-lang="es">Español</button>
-                        <button class="lang-option" data-lang="ja">日本語</button>
-                    </div>
-                </li>
-                <li><a href="download.html" class="btn-primary" data-i18n="nav-play">Jugar Ahora</a></li>
+    <header id="main-header" class="site-header">
+        <nav class="container" aria-label="Navegación principal">
+            <a class="site-brand" href="index.html" aria-label="Rearview - inicio"><img src="isotipo.png" alt=""><span>REARVIEW<small>BYTEPUNK STUDIOS</small></span></a>
+            <ul class="nav-links" id="site-navigation">
+                <li><a href="index.html#universe" data-copy="navGame">El juego</a></li>
+                <li><a href="drivers.html" data-copy="navDrivers">Pilotos</a></li>
+                <li><a href="patch-notes.html" data-copy="navNews">Novedades</a></li>
+                <li><a href="support.html" data-copy="navSupport">Apoyar</a></li>
+                <li class="lang-selector"><button id="lang-btn" class="lang-btn" type="button" aria-label="Cambiar idioma" aria-expanded="false"><span id="current-lang">ES</span><span aria-hidden="true">⌄</span></button><div id="lang-dropdown" class="lang-dropdown"><button class="lang-option" data-lang="es">Español</button><button class="lang-option" data-lang="en">English</button><button class="lang-option" data-lang="ja">日本語</button></div></li>
+                <li><a href="download.html" class="btn-primary nav-download" data-copy="navDownload">Descargar</a></li>
             </ul>
         </nav>
     </header>
@@ -70,46 +58,46 @@
                             </div>
                         </div>
                     </div>
-                    <p class="subtitle fade-in-up delay-1" data-i18n="drivers-subtitle">THE ARENA AWAITS YOUR LEGACY</p>
+                    <p class="subtitle fade-in-up delay-1" data-i18n="drivers-subtitle">CONOCE A LOS PILOTOS DE REARVIEW</p>
                 </div>
 
                 <div class="drivers-grid reveal-item delay-2" id="drivers-grid">
-                    <div class="driver-card" data-driver="breakway" data-role="DPS" data-name="Breakway">
+                    <div class="driver-card" id="breakway" data-driver="breakway" data-role="DPS" data-name="Breakway">
                         <div class="driver-image" style="background-image: url('breakway.png');"></div>
                         <div class="role-icon"><i class="fa-solid fa-crosshairs"></i></div>
                         <div class="driver-info">
                             <h3>Breakway</h3>
                         </div>
                     </div>
-                    <div class="driver-card" data-driver="sneaky" data-role="DPS" data-name="Sneaky">
+                    <div class="driver-card" id="sneaky" data-driver="sneaky" data-role="DPS" data-name="Sneaky">
                         <div class="driver-image" style="background-image: url('sneaky.png');"></div>
                         <div class="role-icon"><i class="fa-solid fa-crosshairs"></i></div>
                         <div class="driver-info">
                             <h3>Sneaky</h3>
                         </div>
                     </div>
-                    <div class="driver-card" data-driver="deadloader" data-role="Tank" data-name="Deadloader">
+                    <div class="driver-card" id="deadloader" data-driver="deadloader" data-role="Tank" data-name="Deadloader">
                         <div class="driver-image" style="background-image: url('deadloader.png');"></div>
                         <div class="role-icon"><i class="fa-solid fa-shield-halved"></i></div>
                         <div class="driver-info">
                             <h3>Deadloader</h3>
                         </div>
                     </div>
-                    <div class="driver-card" data-driver="juggernaut" data-role="Tank" data-name="Juggernaut">
+                    <div class="driver-card" id="juggernaut" data-driver="juggernaut" data-role="Tank" data-name="Juggernaut">
                         <div class="driver-image" style="background-image: url('juggernaut.png');"></div>
                         <div class="role-icon"><i class="fa-solid fa-shield-halved"></i></div>
                         <div class="driver-info">
                             <h3>Juggernaut</h3>
                         </div>
                     </div>
-                    <div class="driver-card" data-driver="sprayer" data-role="Support" data-name="Sprayer">
+                    <div class="driver-card" id="sprayer" data-driver="sprayer" data-role="Support" data-name="Sprayer">
                         <div class="driver-image" style="background-image: url('sprayer.png');"></div>
                         <div class="role-icon"><i class="fa-solid fa-plus"></i></div>
                         <div class="driver-info">
                             <h3>Sprayer</h3>
                         </div>
                     </div>
-                    <div class="driver-card" data-driver="welfare" data-role="Support" data-name="Welfare">
+                    <div class="driver-card" id="welfare" data-driver="welfare" data-role="Support" data-name="Welfare">
                         <div class="driver-image" style="background-image: url('welfare.png');"></div>
                         <div class="role-icon"><i class="fa-solid fa-plus"></i></div>
                         <div class="driver-info">
@@ -126,32 +114,15 @@
         </section>
     </main>
 
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-logo">
-                <img src="logo.png" alt="Rearview Logo">
-            </div>
-            <p data-i18n="footer-copy">&copy; 2025 Rearview Games. Todos los derechos reservados.</p>
-            <div class="social-links">
-                <a href="https://x.com/RearviewGame" target="_blank" rel="noopener" aria-label="X / Twitter" class="social-icon">
-                    <i class="fa-brands fa-x-twitter"></i>
-                </a>
-                <a href="https://discord.gg/JERPPjzKcg" target="_blank" rel="noopener" aria-label="Discord" class="social-icon">
-                    <i class="fa-brands fa-discord"></i>
-                </a>
-                <a href="https://www.youtube.com/@RearviewGame" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon">
-                    <i class="fa-brands fa-youtube"></i>
-                </a>
-            </div>
-        </div>
-    </footer>
+    <footer class="rv-footer"><div class="rv-container footer-top"><a class="footer-wordmark" href="index.html"><img src="logo.png" alt="Rearview"></a><p data-copy="footerTagline">Combate vehicular por equipos.<br>Hecho por Bytepunk Studios.</p><div class="footer-nav"><a href="drivers.html" data-copy="navDrivers">Pilotos</a><a href="patch-notes.html" data-copy="navNews">Novedades</a><a href="download.html" data-copy="navDownload">Descargar</a><a href="support.html" data-copy="navSupport">Apoyar</a></div><div class="footer-social"><a href="https://discord.gg/JERPPjzKcg" target="_blank" rel="noopener noreferrer">DISCORD ↗</a><a href="https://x.com/RearviewGame" target="_blank" rel="noopener noreferrer">X ↗</a><a href="https://www.youtube.com/@RearviewGame" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a></div></div><div class="rv-container footer-bottom"><span>© 2026 BYTEPUNK STUDIOS</span><span>REARVIEW / <span data-copy="footerBuild">EN DESARROLLO</span></span></div></footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261026c"></script>
+    <script src="site-refresh.js?v=20261026c" defer></script>
 
     <!-- Driver Details Overlay -->
-    <div id="driver-overlay" class="driver-overlay">
+    <div id="driver-overlay" class="driver-overlay" role="dialog" aria-modal="true" aria-label="Detalles del piloto" aria-hidden="true">
         <div class="overlay-bg-gradient"></div>
-        <button class="close-overlay-btn"><i class="fa-solid fa-xmark"></i></button>
+        <button class="close-overlay-btn" aria-label="Cerrar detalles"><i class="fa-solid fa-xmark"></i></button>
 
         <div class="overlay-content">
             <div class="char-image-section">
