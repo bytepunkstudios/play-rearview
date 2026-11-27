@@ -72,3 +72,7 @@
 .patch-detail-page .patch-detail-hero { min-height:auto; padding-top:170px; background:linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px) 0 0/110px 100%, var(--rv-deep); }
 .patch-detail-page .patch-detail-hero::after { display:none; }
 .patch-detail-page .patch-detail-hero-content { padding-bottom:4rem; }
+
+/* Game version label on each update, like a version history. */
+.cl-version { color:#0f1923; background:var(--rv-red); padding:5px 9px; font-weight:800; letter-spacing:.1em; }
+.cl-index-version { color:var(--rv-red); font:800 .62rem Inter,sans-serif; letter-spacing:.12em; }

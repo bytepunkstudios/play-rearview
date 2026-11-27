@@ -9,7 +9,8 @@
             intro: 'Todos los añadidos, mejoras, cambios y correcciones de Rearview durante su desarrollo, ordenados del más reciente al más antiguo.',
             statReleases: 'ACTUALIZACIONES',
             statChanges: 'CAMBIOS',
-            statLatest: 'ÚLTIMA',
+            statLatest: 'ÚLTIMA VERSIÓN',
+            version: 'VERSIÓN',
             filterLabel: 'Filtrar por tipo de cambio',
             all: 'TODO',
             index: 'ÍNDICE',
@@ -25,7 +26,8 @@
             intro: 'Every addition, improvement, change and fix made to Rearview during development, from newest to oldest.',
             statReleases: 'UPDATES',
             statChanges: 'CHANGES',
-            statLatest: 'LATEST',
+            statLatest: 'LATEST VERSION',
+            version: 'VERSION',
             filterLabel: 'Filter by change type',
             all: 'ALL',
             index: 'INDEX',
@@ -41,7 +43,8 @@
             intro: '開発中のRearviewに加えられた追加・改善・変更・修正をすべて、新しい順にまとめています。',
             statReleases: 'アップデート',
             statChanges: '変更点',
-            statLatest: '最新',
+            statLatest: '最新バージョン',
+            version: 'バージョン',
             filterLabel: '変更の種類で絞り込む',
             all: 'すべて',
             index: '目次',
@@ -54,13 +57,9 @@
 
     const releases = [
         {
-            id: '2026-11-27', date: '2026-11-27',
+            id: '0.9.30', version: '0.9.30', date: '2026-11-27',
             title: { es: 'Escenarios destructibles', en: 'Destructible stages', ja: '破壊できるステージ' },
-            summary: {
-                es: 'Los objetos del escenario ahora se rompen, el texto del juego se adapta a cada idioma y llega una ronda de correcciones.',
-                en: 'Stage props now break apart, in-game text adapts to each language, and a round of fixes lands.',
-                ja: 'ステージのオブジェクトが壊れるようになり、ゲーム内テキストが各言語に合わせて調整され、多数の修正が入りました。'
-            },
+            summary: { es: 'Los objetos del escenario ahora se rompen, el texto del juego se adapta a cada idioma y llega una ronda de correcciones.', en: 'Stage props now break apart, in-game text adapts to each language, and a round of fixes lands.', ja: 'ステージのオブジェクトが壊れるようになり、ゲーム内テキストが各言語に合わせて調整され、多数の修正が入りました。' },
             groups: [
                 { heading: { es: 'Escenarios', en: 'Stages', ja: 'ステージ' }, items: [
                     ['added', 'Objetos destructibles: los vehículos los atraviesan a toda velocidad y las armas y explosiones los rompen.', 'Destructible props: vehicles plow through them at full speed, and weapons and explosions break them.', '破壊可能なオブジェクト：車両は全速力で突き破り、武器や爆発でも破壊できます。'],
@@ -83,13 +82,9 @@
             ]
         },
         {
-            id: '2026-11-26', date: '2026-11-26',
-            title: { es: 'Paladín y Partida rápida', en: 'Paladin and Quick Play', ja: 'Paladinとクイックプレイ' },
-            summary: {
-                es: 'Un jefe final gigante para el torneo, emparejamiento online automático y nuevas pinturas legendarias.',
-                en: 'A giant final boss for the tournament, automatic online matchmaking and new legendary paints.',
-                ja: 'トーナメントの巨大な最終ボス、オンラインの自動マッチング、そして新しいレジェンダリーペイント。'
-            },
+            id: '0.9.29', version: '0.9.29', date: '2026-11-27',
+            title: { es: 'Paladín, Entrenamiento y Partida rápida', en: 'Paladin, Training and Quick Play', ja: 'Paladin、トレーニング、クイックプレイ' },
+            summary: { es: 'Un jefe final gigante, un tutorial completo guiado por Sneaky, emparejamiento online automático y nuevas pinturas legendarias.', en: 'A giant final boss, a full tutorial guided by Sneaky, automatic online matchmaking and new legendary paints.', ja: '巨大な最終ボス、Sneakyが案内する本格的なチュートリアル、オンラインの自動マッチング、新しいレジェンダリーペイント。' },
             groups: [
                 { heading: { es: 'Jefe final: Paladín', en: 'Final boss: Paladin', ja: '最終ボス：Paladin' }, items: [
                     ['added', 'Paladín, un guardián de 34 m, es el nuevo jefe final del torneo una vez desbloqueado Rumbler.', 'Paladin, a 34 m guardian, is the tournament\'s new final boss once Rumbler is unlocked.', 'Rumbler解放後、全長34mの守護者Paladinがトーナメントの新たな最終ボスとして登場。'],
@@ -111,18 +106,7 @@
                     ['added', 'Los vehículos volcados de lado o sobre el techo se enderezan solos.', 'Vehicles resting on their side or roof now right themselves.', '横転したり屋根を下にした車両が自動で起き上がるように。'],
                     ['fixed', 'Reaparecer flotando después de un BonoRoar.', 'Respawning while floating after a BonoRoar.', 'BonoRoar後に浮いたままリスポーンする問題を修正。'],
                     ['fixed', 'Las ruedas de Juggernaut ahora se ajustan correctamente a su modelo.', 'Juggernaut\'s wheels now fit its model correctly.', 'Juggernautのタイヤがモデルに正しく合うように修正。']
-                ] }
-            ]
-        },
-        {
-            id: '2026-11-25', date: '2026-11-25',
-            title: { es: 'Entrenamiento y tutorial', en: 'Training and tutorial', ja: 'トレーニングとチュートリアル' },
-            summary: {
-                es: 'Un tutorial completo guiado por Sneaky, un campo de pruebas y una galería de pilotos renovada.',
-                en: 'A full tutorial guided by Sneaky, a practice range and a refreshed drivers gallery.',
-                ja: 'Sneakyが案内する本格的なチュートリアル、練習場、そしてリニューアルしたドライバーギャラリー。'
-            },
-            groups: [
+                ] },
                 { heading: { es: 'Entrenamiento', en: 'Training', ja: 'トレーニング' }, items: [
                     ['added', 'Nuevo menú Entrenamiento con Tutorial y Campo de pruebas.', 'New Training menu with Tutorial and Practice Range.', 'チュートリアルと練習場を備えた新しいトレーニングメニュー。'],
                     ['added', 'Tutorial de 5 capítulos con lista de objetivos que se comprueban con lo que haces en el juego.', 'A 5-chapter tutorial with an objective checklist checked against what you actually do.', '実際のプレイ内容で達成判定される目標リスト付きの全5章のチュートリアル。'],
@@ -141,37 +125,59 @@
                     ['improved', 'Las luces del garaje proyectan sombras suaves y más nítidas.', 'Garage lights cast softer, sharper shadows.', 'ガレージの照明がより柔らかく精細な影を落とすように。']
                 ] },
                 { heading: { es: 'Jugabilidad y balance', en: 'Gameplay and balance', ja: 'ゲームプレイとバランス' }, items: [
-                    ['changed', 'La marcha atrás funciona como la marcha adelante: misma velocidad, dirección no invertida y turbo igual de rápido.', 'Reverse now mirrors forward driving: same speed, non-inverted steering and an equally fast turbo.', 'バックが前進と同じ挙動に：同じ速度、反転しないハンドル、同等のターボ。'],
                     ['changed', 'Activar el turbo apaga el estado Quemado.', 'Starting a turbo puts out Burning.', 'ターボを使うと炎上状態が消えるように。'],
-                    ['improved', 'Breakway pega más fuerte: Blaze, Flame Orbit y los misiles de su ultimate hacen más daño.', 'Breakway hits harder: Blaze, Flame Orbit and his ultimate missiles deal more damage.', 'Breakwayの火力アップ：Blaze、Flame Orbit、アルティメットのミサイルのダメージが増加。'],
-                    ['improved', 'Todos los bots usan sus habilidades con más frecuencia según su dificultad, y el turbo en más situaciones.', 'All bots use their abilities more often according to difficulty, and use turbo in more situations.', '全ボットが難易度に応じてアビリティをより頻繁に使い、ターボもより多くの場面で使用。'],
                     ['improved', 'El bot de Juggernaut lleva a sus presas contra la pared más cercana, también online.', 'The Juggernaut bot carries captured enemies into the nearest wall, online too.', 'Juggernautのボットが捕まえた敵を最寄りの壁へ叩きつけるように（オンラインでも）。'],
                     ['added', 'Selector de idioma (English / Español Latino) en Opciones, desde el menú principal y el de pausa.', 'Language selector (English / Latin American Spanish) in Options, from the main and pause menus.', 'オプションに言語選択（英語 / ラテンアメリカスペイン語）を追加（メインメニューとポーズメニュー）。'],
                     ['improved', '42 traducciones al español corregidas en voces, diálogos y biografías.', '42 Spanish translations fixed across voice lines, dialogue and bios.', 'ボイス、会話、プロフィールのスペイン語訳42件を修正。']
                 ] },
                 { heading: { es: 'Misiones', en: 'Missions', ja: 'ミッション' }, items: [
-                    ['improved', 'Las tarjetas de misión se despliegan para explicar cómo completarlas y qué victorias cuentan.', 'Mission cards expand to explain how to complete them and which wins count.', 'ミッションカードを展開すると、達成方法と対象となる勝利条件が確認できます。'],
-                    ['fixed', 'Las victorias en Todos contra todos ahora cuentan para las misiones.', 'Free for All wins now count toward missions.', 'フリー・フォー・オールの勝利がミッションにカウントされるように修正。'],
                     ['changed', 'Un desafío perdido vuelve a estar disponible tras la siguiente victoria válida.', 'A lost challenge becomes available again after your next valid win.', '敗れたチャレンジは、次の有効な勝利の後に再挑戦できます。']
                 ] },
                 { heading: { es: 'Correcciones', en: 'Fixes', ja: '修正' }, items: [
                     ['fixed', 'Bloqueo al recibir un Shock dentro del tornado de Storm.', 'A freeze when shocked inside Storm\'s tornado.', 'Stormの竜巻内でShockを受けると固まる問題を修正。'],
                     ['fixed', 'Una invulnerabilidad que nunca terminaba.', 'An invulnerability that never ended.', '無敵状態が終わらない問題を修正。'],
                     ['fixed', 'El ratón ahora se libera o bloquea correctamente en todos los menús y pantallas.', 'The mouse cursor is now correctly freed or locked across all menus and screens.', 'すべてのメニューと画面でマウスカーソルが正しく解放・固定されるように修正。'],
-                    ['fixed', 'Volumen de diálogos, botón de revancha, foto en Duelo por equipos y sonido y humo de las ultimates de Storm y Welfare.', 'Dialogue volume, the Rematch button, the Team Deathmatch photo, and Storm\'s and Welfare\'s ultimate sound and smoke.', '会話音量、リマッチボタン、チームデスマッチの写真、StormとWelfareのアルティメットの音と煙を修正。'],
-                    ['fixed', 'Los bots aleatorios ya no eligen personajes bloqueados.', 'Random bots no longer pick locked characters.', 'ランダムボットがロック中のキャラクターを選ばないように修正。']
+                    ['fixed', 'Volumen de diálogos, botón de revancha, foto en Duelo por equipos y sonido y humo de las ultimates de Storm y Welfare.', 'Dialogue volume, the Rematch button, the Team Deathmatch photo, and Storm\'s and Welfare\'s ultimate sound and smoke.', '会話音量、リマッチボタン、チームデスマッチの写真、StormとWelfareのアルティメットの音と煙を修正。']
                 ] }
             ]
         },
         {
-            id: '2026-11-22', date: '2026-11-22',
-            title: { es: 'Misiones, Scrap y Sgt. Briggs', en: 'Missions, Scrap and Sgt. Briggs', ja: 'ミッション、スクラップ、Sgt. Briggs' },
-            summary: {
-                es: 'Llegan las misiones, una moneda para comprar pinturas, el kit completo de Briggs y mejoras grandes al online.',
-                en: 'Missions arrive, along with a currency to buy paints, Briggs\'s full kit and major online improvements.',
-                ja: 'ミッション、ペイント購入用の通貨、Briggsの全アビリティ、そしてオンラインの大幅な改善が登場。'
-            },
+            id: '0.9.28', version: '0.9.25 – 0.9.28', date: '2026-11-23',
+            title: { es: 'Marcha atrás y misiones', en: 'Reverse driving and missions', ja: 'バック走行とミッション' },
+            summary: { es: 'La marcha atrás se conduce como hacia delante, Breakway pega más fuerte y las misiones se explican mejor.', en: 'Reverse now drives like forward, Breakway hits harder and missions explain themselves better.', ja: 'バックが前進と同じ感覚になり、Breakwayが強化され、ミッションの説明が分かりやすくなりました。' },
             groups: [
+                { heading: { es: 'Jugabilidad y balance', en: 'Gameplay and balance', ja: 'ゲームプレイとバランス' }, items: [
+                    ['changed', 'La marcha atrás funciona como la marcha adelante: misma velocidad, dirección no invertida y turbo igual de rápido.', 'Reverse now mirrors forward driving: same speed, non-inverted steering and an equally fast turbo.', 'バックが前進と同じ挙動に：同じ速度、反転しないハンドル、同等のターボ。'],
+                    ['improved', 'Breakway pega más fuerte: Blaze, Flame Orbit y los misiles de su ultimate hacen más daño.', 'Breakway hits harder: Blaze, Flame Orbit and his ultimate missiles deal more damage.', 'Breakwayの火力アップ：Blaze、Flame Orbit、アルティメットのミサイルのダメージが増加。'],
+                    ['improved', 'Todos los bots usan sus habilidades con más frecuencia según su dificultad, y el turbo en más situaciones.', 'All bots use their abilities more often according to difficulty, and use turbo in more situations.', '全ボットが難易度に応じてアビリティをより頻繁に使い、ターボもより多くの場面で使用。']
+                ] },
+                { heading: { es: 'Misiones', en: 'Missions', ja: 'ミッション' }, items: [
+                    ['improved', 'Las tarjetas de misión se despliegan para explicar cómo completarlas y qué victorias cuentan.', 'Mission cards expand to explain how to complete them and which wins count.', 'ミッションカードを展開すると、達成方法と対象となる勝利条件が確認できます。'],
+                    ['fixed', 'Las victorias en Todos contra todos ahora cuentan para las misiones.', 'Free for All wins now count toward missions.', 'フリー・フォー・オールの勝利がミッションにカウントされるように修正。']
+                ] },
+                { heading: { es: 'Correcciones', en: 'Fixes', ja: '修正' }, items: [
+                    ['fixed', 'Los bots aleatorios ya no eligen personajes bloqueados.', 'Random bots no longer pick locked characters.', 'ランダムボットがロック中のキャラクターを選ばないように修正。'],
+                    ['fixed', 'La navegación con mando en Misiones, galería de pilotos y selector de pintura.', 'Gamepad navigation in Missions, the drivers gallery and the paint picker.', 'ミッション、ドライバーギャラリー、ペイント選択でのゲームパッド操作を修正。']
+                ] }
+            ]
+        },
+        {
+            id: '0.9.24', version: '0.9.24', date: '2026-11-23',
+            title: { es: 'Storm, Sgt. Briggs, misiones y Scrap', en: 'Storm, Sgt. Briggs, missions and Scrap', ja: 'Storm、Sgt. Briggs、ミッション、スクラップ' },
+            summary: { es: 'Dos héroes completan su kit, los héroes hablan con subtítulos y llegan las misiones y una moneda para comprar pinturas.', en: 'Two heroes complete their kits, heroes speak with subtitles, and missions arrive with a currency to buy paints.', ja: '2人のヒーローのアビリティが完成し、ヒーローが字幕付きで話し、ミッションとペイント購入用の通貨が登場。' },
+            groups: [
+                { heading: { es: 'Storm', en: 'Storm', ja: 'Storm' }, items: [
+                    ['added', 'Q – Dash de rayo con 3 cargas: atraviesa enemigos y salta al siguiente cercano.', 'Q – Lightning dash with 3 charges: it passes through enemies and jumps to the next one nearby.', 'Q – 3チャージの稲妻ダッシュ：敵を貫き、近くの次の敵へ連鎖します。'],
+                    ['added', 'E – Tres mini tornados que persiguen y levantan a los enemigos.', 'E – Three mini tornadoes that home in and lift enemies.', 'E – 敵を追尾して持ち上げる3つのミニ竜巻。'],
+                    ['added', 'R – Tornado: una tormenta eléctrica gigante que atrae hasta 16 enemigos y lanza rayos.', 'R – Tornado: a giant electric storm that pulls in up to 16 enemies and strikes with lightning.', 'R – Tornado：最大16体の敵を吸い込み、雷を落とす巨大な電撃の嵐。'],
+                    ['added', 'Sonidos, voces y ambiente de lluvia propios para sus habilidades.', 'Dedicated sounds, voice lines and rain ambience for her abilities.', 'アビリティ専用のサウンド、ボイス、雨の環境音。'],
+                    ['improved', 'Su vehículo es más rápido y gira con más agarre.', 'Her vehicle is faster and turns with more grip.', '車両がより速く、よりグリップの効いた旋回に。']
+                ] },
+                { heading: { es: 'Voces', en: 'Voices', ja: 'ボイス' }, items: [
+                    ['added', 'Sistema de voces de héroes: frases al aparecer, eliminar, en rachas, con la ultimate lista y más.', 'Hero voice system: lines on spawn, kills, streaks, ultimate ready and more.', 'ヒーローボイスシステム：出現、撃破、連続キル、アルティメット準備完了などで台詞を再生。'],
+                    ['added', 'Voces para Storm, Breakway, Sneaky, Juggernaut y Sprayer, con subtítulos en inglés y español.', 'Voices for Storm, Breakway, Sneaky, Juggernaut and Sprayer, with English and Spanish subtitles.', 'Storm、Breakway、Sneaky、Juggernaut、Sprayerのボイス（英語・スペイン語字幕付き）。'],
+                    ['added', 'Etiqueta de quién habla con barras de audio sobre los subtítulos.', 'A speaker tag with audio bars above the subtitles.', '字幕の上に話者名と音声バーを表示。']
+                ] },
                 { heading: { es: 'Misiones', en: 'Missions', ja: 'ミッション' }, items: [
                     ['added', 'Menú de Misiones a pantalla completa, con filtros, contadores y anillos de progreso.', 'A full-screen Missions menu with filters, counters and progress rings.', 'フィルター、カウンター、進行リング付きのフルスクリーンのミッションメニュー。'],
                     ['added', 'Storm y Sgt. Briggs se desbloquean completando misiones y ganando su desafío.', 'Storm and Sgt. Briggs unlock by completing missions and winning their challenge.', 'ミッションを達成しチャレンジに勝利すると、StormとSgt. Briggsが解放されます。'],
@@ -208,33 +214,19 @@
                     ['changed', 'Durante la ultimate de Juggernaut se pueden usar escudo y embestida en modo conducción.', 'Shield and Ram can be used in drive mode during Juggernaut\'s ultimate.', 'Juggernautのアルティメット中も運転モードでシールドとラムが使えるように。'],
                     ['changed', 'Las habilidades se bloquean durante el READY del torneo.', 'Abilities are blocked during the tournament READY.', 'トーナメントのREADY中はアビリティが使用不可に。'],
                     ['fixed', 'Los misiles disparados hacia atrás persiguen bien al objetivo, y los disparos bajo vehículos altos como Rumbler cuentan como impacto.', 'Missiles fired backward now home in properly, and shots under tall vehicles like Rumbler count as hits.', '後方に撃ったミサイルが正しく追尾し、Rumblerのような背の高い車両の下を通る攻撃も命中扱いに。'],
-                    ['fixed', 'Spike Rush de Rumbler atrapa también a vehículos pequeños como Makoto.', 'Rumbler\'s Spike Rush now catches small vehicles like Makoto.', 'RumblerのSpike RushがMakotoのような小型車両も捕まえられるように。'],
-                    ['fixed', 'La navegación con mando en Misiones, galería de pilotos y selector de pintura.', 'Gamepad navigation in Missions, the drivers gallery and the paint picker.', 'ミッション、ドライバーギャラリー、ペイント選択でのゲームパッド操作を修正。']
+                    ['fixed', 'Spike Rush de Rumbler atrapa también a vehículos pequeños como Makoto.', 'Rumbler\'s Spike Rush now catches small vehicles like Makoto.', 'RumblerのSpike RushがMakotoのような小型車両も捕まえられるように。']
+                ] },
+                { heading: { es: 'Correcciones', en: 'Fixes', ja: '修正' }, items: [
+                    ['fixed', 'Sgt. Briggs ya se puede conducir con normalidad.', 'Sgt. Briggs can now be driven normally.', 'Sgt. Briggsが正常に運転できるように修正。'],
+                    ['fixed', 'Bots que se congelaban tras morir atrapados por Storm o Makoto, y controles bloqueados al cambiar de héroe.', 'Bots freezing after dying while caught by Storm or Makoto, and controls locked after swapping heroes.', 'StormやMakotoに捕まって倒れたボットが固まる問題と、ヒーロー変更後に操作できない問題を修正。']
                 ] }
             ]
         },
         {
-            id: '2026-11-19', date: '2026-11-19',
-            title: { es: 'Storm, voces y progreso guardado', en: 'Storm, voices and saved progress', ja: 'Storm、ボイス、進行データの保存' },
-            summary: {
-                es: 'Storm completa su kit de tormenta, los héroes hablan con subtítulos y tu progreso se guarda con tu cuenta de Steam.',
-                en: 'Storm completes her storm kit, heroes speak with subtitles and your progress is saved with your Steam account.',
-                ja: 'Stormの嵐のアビリティが完成し、ヒーローが字幕付きで話し、進行状況がSteamアカウントに保存されるように。'
-            },
+            id: '0.9.23', version: '0.9.22 – 0.9.23', date: '2026-11-17',
+            title: { es: 'Progreso guardado y Steam', en: 'Saved progress and Steam', ja: '進行データの保存とSteam' },
+            summary: { es: 'Tu progreso y tus ajustes se guardan con tu cuenta de Steam, y Rumbler se desbloquea en el torneo.', en: 'Your progress and settings are saved with your Steam account, and Rumbler unlocks in the tournament.', ja: '進行状況と設定がSteamアカウントに保存され、トーナメントでRumblerを解放できるように。' },
             groups: [
-                { heading: { es: 'Storm', en: 'Storm', ja: 'Storm' }, items: [
-                    ['added', 'Q – Dash de rayo con 3 cargas: atraviesa enemigos y salta al siguiente cercano.', 'Q – Lightning dash with 3 charges: it passes through enemies and jumps to the next one nearby.', 'Q – 3チャージの稲妻ダッシュ：敵を貫き、近くの次の敵へ連鎖します。'],
-                    ['added', 'E – Tres mini tornados que persiguen y levantan a los enemigos.', 'E – Three mini tornadoes that home in and lift enemies.', 'E – 敵を追尾して持ち上げる3つのミニ竜巻。'],
-                    ['added', 'R – Tornado: una tormenta eléctrica gigante que atrae hasta 16 enemigos y lanza rayos.', 'R – Tornado: a giant electric storm that pulls in up to 16 enemies and strikes with lightning.', 'R – Tornado：最大16体の敵を吸い込み、雷を落とす巨大な電撃の嵐。'],
-                    ['added', 'Sonidos, voces y ambiente de lluvia propios para sus habilidades.', 'Dedicated sounds, voice lines and rain ambience for her abilities.', 'アビリティ専用のサウンド、ボイス、雨の環境音。'],
-                    ['improved', 'Su vehículo es más rápido y gira con más agarre.', 'Her vehicle is faster and turns with more grip.', '車両がより速く、よりグリップの効いた旋回に。']
-                ] },
-                { heading: { es: 'Voces', en: 'Voices', ja: 'ボイス' }, items: [
-                    ['added', 'Sistema de voces de héroes: frases al aparecer, eliminar, en rachas, con la ultimate lista y más.', 'Hero voice system: lines on spawn, kills, streaks, ultimate ready and more.', 'ヒーローボイスシステム：出現、撃破、連続キル、アルティメット準備完了などで台詞を再生。'],
-                    ['added', 'Voces para Storm, Breakway, Sneaky, Juggernaut y Sprayer, con subtítulos en inglés y español.', 'Voices for Storm, Breakway, Sneaky, Juggernaut and Sprayer, with English and Spanish subtitles.', 'Storm、Breakway、Sneaky、Juggernaut、Sprayerのボイス（英語・スペイン語字幕付き）。'],
-                    ['added', 'Etiqueta de quién habla con barras de audio sobre los subtítulos.', 'A speaker tag with audio bars above the subtitles.', '字幕の上に話者名と音声バーを表示。'],
-                    ['added', 'Grito al morir para cada uno de los 8 personajes.', 'A death scream for each of the 8 characters.', '8人のキャラクターそれぞれに撃破時の叫び声を追加。']
-                ] },
                 { heading: { es: 'Progreso y Steam', en: 'Progress and Steam', ja: '進行状況とSteam' }, items: [
                     ['added', 'El progreso se guarda en Documentos\\My Games\\Rearview, ligado a tu cuenta de Steam.', 'Progress is saved in Documents\\My Games\\Rearview, tied to your Steam account.', '進行状況はSteamアカウントに紐づけてDocuments\\My Games\\Rearviewに保存。'],
                     ['added', 'Inicio de sesión automático con tu nombre de Steam.', 'Automatic sign-in with your Steam name.', 'Steamの名前で自動ログイン。'],
@@ -250,21 +242,15 @@
                     ['improved', 'Nueva barra de vida del jefe y textos de carga «PREPÁRATE PARA EL PRÓXIMO DUELO».', 'A new boss health bar and "GEAR UP FOR THE NEXT SHOWDOWN" loading texts.', '新しいボスの体力バーと「次の決戦に備えよ」のロード画面テキスト。']
                 ] },
                 { heading: { es: 'Correcciones', en: 'Fixes', ja: '修正' }, items: [
-                    ['fixed', 'Sgt. Briggs ya se puede conducir con normalidad.', 'Sgt. Briggs can now be driven normally.', 'Sgt. Briggsが正常に運転できるように修正。'],
                     ['fixed', 'Online: las ruedas, la carrocería y el piloto siguen al vehículo, y Makoto ya no aparece en pose T.', 'Online: wheels, body and driver now follow the vehicle, and Makoto no longer appears in a T-pose.', 'オンライン：タイヤ、車体、ドライバーが車両に追従し、MakotoがTポーズにならないように修正。'],
-                    ['fixed', 'La ultimate de Mischief se ve online igual que offline.', 'Mischief\'s ultimate looks the same online as offline.', 'Mischiefのアルティメットがオンラインでもオフラインと同じ表示に。'],
-                    ['fixed', 'Bots que se congelaban tras morir atrapados por Storm o Makoto, y controles bloqueados al cambiar de héroe.', 'Bots freezing after dying while caught by Storm or Makoto, and controls locked after swapping heroes.', 'StormやMakotoに捕まって倒れたボットが固まる問題と、ヒーロー変更後に操作できない問題を修正。']
+                    ['fixed', 'La ultimate de Mischief se ve online igual que offline.', 'Mischief\'s ultimate looks the same online as offline.', 'Mischiefのアルティメットがオンラインでもオフラインと同じ表示に。']
                 ] }
             ]
         },
         {
-            id: '2026-11-16', date: '2026-11-16',
+            id: '0.9.21', version: '0.9.21', date: '2026-11-17',
             title: { es: 'Conducción arcade y Rumbler', en: 'Arcade driving and Rumbler', ja: 'アーケード操作とRumbler' },
-            summary: {
-                es: 'Todos los vehículos estrenan una conducción arcade nueva, Rumbler recibe su kit y el torneo gana un jefe final.',
-                en: 'Every vehicle gets new arcade driving, Rumbler receives her kit and the tournament gains a final boss.',
-                ja: '全車両に新しいアーケード操作を導入し、Rumblerのアビリティが揃い、トーナメントに最終ボスが登場。'
-            },
+            summary: { es: 'Todos los vehículos estrenan una conducción arcade nueva, Rumbler recibe su kit y el torneo gana un jefe final.', en: 'Every vehicle gets new arcade driving, Rumbler receives her kit and the tournament gains a final boss.', ja: '全車両に新しいアーケード操作を導入し、Rumblerのアビリティが揃い、トーナメントに最終ボスが登場。' },
             groups: [
                 { heading: { es: 'Conducción', en: 'Driving', ja: 'ドライビング' }, items: [
                     ['changed', 'Nueva física de conducción arcade para todos los vehículos, con armas, habilidades y turbo intactos.', 'New arcade driving physics for every vehicle, with weapons, abilities and turbo intact.', '武器、アビリティ、ターボはそのままに、全車両へ新しいアーケード物理を導入。'],
@@ -294,25 +280,28 @@
                 { heading: { es: 'Menú', en: 'Menu', ja: 'メニュー' }, items: [
                     ['added', 'Tarjeta de Minijuegos en el modo Solo (Kart y Zombie Survival, próximamente).', 'A Minigames card in Solo mode (Kart and Zombie Survival, coming soon).', 'ソロモードにミニゲームカードを追加（カート、ゾンビサバイバルは近日公開）。'],
                     ['improved', 'En la selección de personaje los vehículos caen al suelo con un pequeño rebote.', 'In character select, vehicles drop onto the floor with a small bounce.', 'キャラクター選択画面で車両が小さくバウンドしながら着地するように。']
+                ] },
+                { heading: { es: 'Más cambios', en: 'More changes', ja: 'その他の変更' }, items: [
+                    ['fixed', 'Los misiles teledirigidos ya no confunden un puente con el suelo.', 'Homing missiles no longer mistake a bridge for the ground.', '追尾ミサイルが橋を地面と誤認しないように修正。'],
+                    ['added', 'Aviso de juego en desarrollo con acceso a Discord, y aviso del modo online experimental.', 'An in-development notice with a Discord link, and an experimental online mode notice.', 'Discordリンク付きの開発中のお知らせと、実験的なオンラインモードのお知らせ。'],
+                    ['changed', 'En Online solo se muestran Duelo por equipos y Todos contra todos.', 'Online now shows only Team Deathmatch and Free for All.', 'オンラインではチームデスマッチとフリー・フォー・オールのみ表示。'],
+                    ['fixed', 'Makoto ya no se queda pegado a los restos de vehículos y gira igual que Breakway.', 'Makoto no longer sticks to wrecks and turns as tightly as Breakway.', 'Makotoが残骸に引っかからず、Breakwayと同じ旋回半径になるように修正。'],
+                    ['fixed', 'En el torneo ya no se puede cambiar de personaje.', 'You can no longer switch characters in the tournament.', 'トーナメント中にキャラクターを変更できる問題を修正。'],
+                    ['fixed', 'La iluminación del suelo ya no cambia al girar la cámara.', 'Ground lighting no longer changes as the camera turns.', 'カメラを回すと地面の明るさが変わる問題を修正。']
                 ] }
             ]
         },
         {
-            id: '2026-11-11', date: '2026-11-11',
+            id: '0.9.20', version: '0.9.20', date: '2026-11-10',
             title: { es: 'Sixpack y bots más listos', en: 'Sixpack and smarter bots', ja: 'Sixpackと賢くなったボット' },
-            summary: {
-                es: 'Un nuevo ítem de salvas de cohetes, misiles más espectaculares, una Mischief renovada y bots que piensan mejor.',
-                en: 'A new rocket-salvo item, flashier missiles, a reworked Mischief and bots that think better.',
-                ja: 'ロケット一斉発射の新アイテム、迫力を増したミサイル、生まれ変わったMischief、そして賢くなったボット。'
-            },
+            summary: { es: 'Un nuevo ítem de salvas de cohetes, misiles más espectaculares, una Mischief renovada y bots que piensan mejor.', en: 'A new rocket-salvo item, flashier missiles, a reworked Mischief and bots that think better.', ja: 'ロケット一斉発射の新アイテム、迫力を増したミサイル、生まれ変わったMischief、そして賢くなったボット。' },
             groups: [
                 { heading: { es: 'Ítems y misiles', en: 'Items and missiles', ja: 'アイテムとミサイル' }, items: [
                     ['added', 'Nuevo ítem Sixpack: se carga encendiendo 6 luces y lanza dos salvas de 6 cohetes teledirigidos.', 'New Sixpack item: it charges by lighting 6 lamps and fires two salvos of 6 homing rockets.', '新アイテムSixpack：6つのランプを点灯させてチャージし、追尾ロケット6発の一斉射撃を2回行います。'],
                     ['added', 'Barra de carga del Sixpack bajo la retícula.', 'A Sixpack charge bar under the reticle.', '照準の下にSixpackのチャージバーを表示。'],
                     ['improved', 'Todos los misiles dejan estelas de humo de su color, con llama, brillo y brasas.', 'All missiles leave smoke trails in their own color, with flame, glow and embers.', 'すべてのミサイルが固有色の煙を残し、炎、光、火の粉を伴うように。'],
                     ['added', 'Sonidos propios de lanzamiento y de vuelo para cada misil.', 'Dedicated launch and flight sounds for each missile.', 'ミサイルごとに専用の発射音と飛行音を追加。'],
-                    ['improved', 'Blaze tiene sonido de lanzamiento y una explosión más potente con temblor de cámara.', 'Blaze has a launch sound and a stronger explosion with camera shake.', 'Blazeに発射音と、カメラが揺れるより強力な爆発を追加。'],
-                    ['fixed', 'Los misiles teledirigidos ya no confunden un puente con el suelo.', 'Homing missiles no longer mistake a bridge for the ground.', '追尾ミサイルが橋を地面と誤認しないように修正。']
+                    ['improved', 'Blaze tiene sonido de lanzamiento y una explosión más potente con temblor de cámara.', 'Blaze has a launch sound and a stronger explosion with camera shake.', 'Blazeに発射音と、カメラが揺れるより強力な爆発を追加。']
                 ] },
                 { heading: { es: 'Héroes', en: 'Heroes', ja: 'ヒーロー' }, items: [
                     ['changed', 'Ultimate de Mischief rediseñada: salta sobre un enemigo, ataca sola desde su techo y su coche es tragado por un portal de tentáculos.', 'Mischief\'s ultimate reworked: she leaps onto an enemy, strikes on her own from the roof, and her car is swallowed by a tentacle portal.', 'Mischiefのアルティメットを刷新：敵に飛び乗り、屋根の上から自動で攻撃し、車両は触手のポータルに飲み込まれます。'],
@@ -320,7 +309,8 @@
                     ['improved', 'Code Red de Welfare: domo de energía más grande y el doble de daño.', 'Welfare\'s Code Red: a larger energy dome and double damage.', 'WelfareのCode Red：エネルギードームが拡大し、ダメージが2倍に。'],
                     ['improved', 'Deadloader pega más fuerte con el Slam y su ultimate, y aturde durante toda la ultimate.', 'Deadloader hits harder with Slam and his ultimate, and stuns throughout the ultimate.', 'DeadloaderのSlamとアルティメットの威力が上がり、アルティメット中は常にスタンさせます。'],
                     ['fixed', 'La embestida de Juggernaut y la pala de Deadloader agarran bien y ya no atraviesan paredes.', 'Juggernaut\'s Ram and Deadloader\'s shovel now grab properly and no longer push through walls.', 'JuggernautのラムとDeadloaderのショベルが正しく掴み、壁を貫通しないように修正。'],
-                    ['fixed', 'La barra de Sneaky se oculta mientras es invisible.', 'Sneaky\'s headbar hides while she is cloaked.', '透明化中はSneakyの頭上バーが非表示に。']
+                    ['fixed', 'La barra de Sneaky se oculta mientras es invisible.', 'Sneaky\'s headbar hides while she is cloaked.', '透明化中はSneakyの頭上バーが非表示に。'],
+                    ['added', 'Grito al morir para cada uno de los 8 personajes.', 'A death scream for each of the 8 characters.', '8人のキャラクターそれぞれに撃破時の叫び声を追加。']
                 ] },
                 { heading: { es: 'Bots', en: 'Bots', ja: 'ボット' }, items: [
                     ['added', 'Los bots usan Remote Shock, Sixpack y Blaze según la situación.', 'Bots use Remote Shock, Sixpack and Blaze depending on the situation.', 'ボットが状況に応じてRemote Shock、Sixpack、Blazeを使用。'],
@@ -329,25 +319,14 @@
                 ] },
                 { heading: { es: 'HUD y menús', en: 'HUD and menus', ja: 'HUDとメニュー' }, items: [
                     ['added', 'Contador de combos en el HUD.', 'A combo counter on the HUD.', 'HUDにコンボカウンターを追加。'],
-                    ['added', 'Aviso de juego en desarrollo con acceso a Discord, y aviso del modo online experimental.', 'An in-development notice with a Discord link, and an experimental online mode notice.', 'Discordリンク付きの開発中のお知らせと、実験的なオンラインモードのお知らせ。'],
-                    ['changed', 'En Online solo se muestran Duelo por equipos y Todos contra todos.', 'Online now shows only Team Deathmatch and Free for All.', 'オンラインではチームデスマッチとフリー・フォー・オールのみ表示。'],
                     ['improved', 'El HUD y las habilidades siguen el idioma elegido.', 'The HUD and abilities follow the selected language.', 'HUDとアビリティ名が選択した言語に対応。']
-                ] },
-                { heading: { es: 'Correcciones', en: 'Fixes', ja: '修正' }, items: [
-                    ['fixed', 'Makoto ya no se queda pegado a los restos de vehículos y gira igual que Breakway.', 'Makoto no longer sticks to wrecks and turns as tightly as Breakway.', 'Makotoが残骸に引っかからず、Breakwayと同じ旋回半径になるように修正。'],
-                    ['fixed', 'En el torneo ya no se puede cambiar de personaje.', 'You can no longer switch characters in the tournament.', 'トーナメント中にキャラクターを変更できる問題を修正。'],
-                    ['fixed', 'La iluminación del suelo ya no cambia al girar la cámara.', 'Ground lighting no longer changes as the camera turns.', 'カメラを回すと地面の明るさが変わる問題を修正。']
                 ] }
             ]
         },
         {
-            id: '2026-11-05', date: '2026-11-05',
+            id: '0.9.19', version: '0.9.15 – 0.9.19', date: '2026-11-05',
             title: { es: 'Modo Torneo y online renovado', en: 'Tournament mode and online overhaul', ja: 'トーナメントモードとオンライン刷新' },
-            summary: {
-                es: 'Nuevo modo Torneo, un online mucho más estable con bots y equipos, y más del doble de FPS.',
-                en: 'A new Tournament mode, much more stable online with bots and teams, and more than double the FPS.',
-                ja: '新しいトーナメントモード、ボットとチームに対応した安定したオンライン、そして2倍以上のFPS。'
-            },
+            summary: { es: 'Nuevo modo Torneo, un online mucho más estable con bots y equipos, y más del doble de FPS.', en: 'A new Tournament mode, much more stable online with bots and teams, and more than double the FPS.', ja: '新しいトーナメントモード、ボットとチームに対応した安定したオンライン、そして2倍以上のFPS。' },
             groups: [
                 { heading: { es: 'Torneo', en: 'Tournament', ja: 'トーナメント' }, items: [
                     ['added', 'Modo Torneo: elige héroe y enfréntate a fases con cada vez más rivales, hasta 9.', 'Tournament mode: pick a hero and fight phases with more and more rivals, up to 9.', 'トーナメントモード：ヒーローを選び、ライバルが増えていくフェーズ（最大9人）に挑戦。'],
@@ -381,93 +360,51 @@
             ]
         },
         {
-            id: '2026-10-09', date: '2026-10-09',
-            title: { es: 'Mischief y Sunsprings', en: 'Mischief and Sunsprings', ja: 'MischiefとSunsprings' },
-            summary: {
-                es: 'Un nuevo héroe, un nuevo escenario y nuevas habilidades de piloto.',
-                en: 'A new hero, a new stage and new driver abilities.',
-                ja: '新ヒーロー、新ステージ、新しいドライバーアビリティ。'
-            },
-            groups: [{ items: [
-                ['added', 'Nuevo héroe: Mischief.', 'New hero: Mischief.', '新ヒーロー：Mischief。'],
-                ['added', 'Nuevo escenario: Sunsprings.', 'New stage: Sunsprings.', '新ステージ：Sunsprings。'],
-                ['added', 'Nuevas habilidades de piloto y Mini Habilidades.', 'New driver abilities and Mini Abilities.', '新しいドライバーアビリティとミニアビリティ。'],
-                ['added', 'Nuevas animaciones de personajes.', 'New character animations.', 'キャラクターの新しいアニメーション。'],
-                ['added', 'Integración con Discord.', 'Discord integration.', 'Discord連携。'],
-                ['improved', 'Mejoras generales de jugabilidad.', 'General gameplay improvements.', 'ゲームプレイ全般の改善。']
-            ] }]
+            id: '0.9.14', version: '0.9.1 – 0.9.14', date: '2026-10-29',
+            title: { es: 'Rearview 0.9', en: 'Rearview 0.9', ja: 'Rearview 0.9' },
+            summary: { es: 'Las primeras versiones distribuidas con Bytepunk Client reúnen todo el trabajo de junio a octubre: Mischief, pantalla dividida, nuevos modelos y una nueva base de red.', en: 'The first versions distributed through Bytepunk Client bring together the work from June to October: Mischief, split-screen, new models and a new network base.', ja: 'Bytepunk Clientで配信された最初のバージョン。6月から10月までの成果をまとめました：Mischief、画面分割、新モデル、新しいネットワーク基盤。' },
+            groups: [
+                { heading: { es: 'Mischief y Sunsprings', en: 'Mischief and Sunsprings', ja: 'MischiefとSunsprings' }, items: [
+                    ['added', 'Nuevo héroe: Mischief.', 'New hero: Mischief.', '新ヒーロー：Mischief。'],
+                    ['added', 'Nuevo escenario: Sunsprings.', 'New stage: Sunsprings.', '新ステージ：Sunsprings。'],
+                    ['added', 'Nuevas habilidades de piloto y Mini Habilidades.', 'New driver abilities and Mini Abilities.', '新しいドライバーアビリティとミニアビリティ。'],
+                    ['added', 'Nuevas animaciones de personajes.', 'New character animations.', 'キャラクターの新しいアニメーション。'],
+                    ['added', 'Integración con Discord.', 'Discord integration.', 'Discord連携。'],
+                    ['improved', 'Mejoras generales de jugabilidad.', 'General gameplay improvements.', 'ゲームプレイ全般の改善。']
+                ] },
+                { heading: { es: 'Pantalla dividida', en: 'Split-screen', ja: '画面分割' }, items: [
+                    ['added', 'Modo de pantalla dividida para dos jugadores.', 'Two-player split-screen mode.', '2人用の画面分割モード。'],
+                    ['improved', 'Mejoras de jugabilidad, personajes y escenarios.', 'Gameplay, character and stage improvements.', 'ゲームプレイ、キャラクター、ステージの改善。']
+                ] },
+                { heading: { es: 'Nuevos modelos de personajes', en: 'New character models', ja: 'キャラクターモデルを一新' }, items: [
+                    ['added', 'Nuevos modelos para Sneaky, Breakway y Juggernaut.', 'New models for Sneaky, Breakway and Juggernaut.', 'Sneaky、Breakway、Juggernautの新モデル。'],
+                    ['added', 'Nuevos modelos para el resto de pilotos.', 'New models for the rest of the drivers.', '残りのドライバーの新モデル。']
+                ] },
+                { heading: { es: 'Habilidades de héroe e interacciones', en: 'Hero abilities and interactions', ja: 'ヒーローアビリティと掛け合い' }, items: [
+                    ['added', 'Kit completo de Breakway: dos habilidades y su ultimate.', 'Breakway\'s full kit: two abilities and his ultimate.', 'Breakwayの全アビリティ：2つのスキルとアルティメット。'],
+                    ['added', 'Primera habilidad de Juggernaut: Ram.', 'Juggernaut\'s first ability: Ram.', 'Juggernautの最初のアビリティ：Ram。'],
+                    ['added', 'Sistema de interacciones entre personajes, con voces.', 'A character interaction system with voice lines.', 'ボイス付きのキャラクター掛け合いシステム。'],
+                    ['added', 'Nuevo sistema de colisiones.', 'A new collision system.', '新しい衝突システム。'],
+                    ['added', 'Nuevo gestor de audio.', 'A new audio manager.', '新しいオーディオマネージャー。'],
+                    ['fixed', 'Pantalla de Game Over.', 'The Game Over screen.', 'ゲームオーバー画面を修正。']
+                ] },
+                { heading: { es: 'Nueva base de red e ítems', en: 'New network base and items', ja: '新ネットワーク基盤とアイテム' }, items: [
+                    ['changed', 'Migración a un nuevo sistema de red (PurrNet).', 'Migration to a new network system (PurrNet).', '新しいネットワークシステム（PurrNet）へ移行。'],
+                    ['improved', 'Sistema de ítems optimizado e inventario funcional.', 'An optimized item system and a working inventory.', 'アイテムシステムの最適化とインベントリの実装。'],
+                    ['added', 'Nuevo ítem de curación.', 'A new health pickup.', '新しい回復アイテム。'],
+                    ['added', 'Nuevas notificaciones en pantalla.', 'New on-screen notifications.', '新しい画面通知。'],
+                    ['added', 'Nuevos sonidos de interfaz y pantalla de carga mejorada.', 'New UI sounds and an improved loading screen.', '新しいUIサウンドと改善されたロード画面。'],
+                    ['added', 'Escena de créditos.', 'A credits scene.', 'クレジット画面。'],
+                    ['fixed', 'Detector de enemigos, barra de vida y menú.', 'Enemy detector, health bar and menu.', '敵検知、体力バー、メニューを修正。']
+                ] }
+            ]
         },
         {
-            id: '2026-09-29', date: '2026-09-29',
-            title: { es: 'Pantalla dividida', en: 'Split-screen', ja: '画面分割' },
-            summary: {
-                es: 'Ya se puede jugar con un amigo en la misma pantalla.',
-                en: 'You can now play with a friend on the same screen.',
-                ja: '同じ画面で友達と一緒に遊べるようになりました。'
-            },
-            groups: [{ items: [
-                ['added', 'Modo de pantalla dividida para dos jugadores.', 'Two-player split-screen mode.', '2人用の画面分割モード。'],
-                ['improved', 'Mejoras de jugabilidad, personajes y escenarios.', 'Gameplay, character and stage improvements.', 'ゲームプレイ、キャラクター、ステージの改善。']
-            ] }]
-        },
-        {
-            id: '2026-08-27', date: '2026-08-27',
-            title: { es: 'Nuevos modelos de personajes', en: 'New character models', ja: 'キャラクターモデルを一新' },
-            summary: {
-                es: 'Todos los pilotos estrenan modelo 3D.',
-                en: 'Every driver gets a new 3D model.',
-                ja: '全ドライバーの3Dモデルを一新。'
-            },
-            groups: [{ items: [
-                ['added', 'Nuevos modelos para Sneaky, Breakway y Juggernaut.', 'New models for Sneaky, Breakway and Juggernaut.', 'Sneaky、Breakway、Juggernautの新モデル。'],
-                ['added', 'Nuevos modelos para el resto de pilotos.', 'New models for the rest of the drivers.', '残りのドライバーの新モデル。']
-            ] }]
-        },
-        {
-            id: '2026-07-27', date: '2026-07-27',
-            title: { es: 'Habilidades de héroe e interacciones', en: 'Hero abilities and interactions', ja: 'ヒーローアビリティと掛け合い' },
-            summary: {
-                es: 'Breakway y Juggernaut estrenan habilidades y los personajes empiezan a hablar entre ellos.',
-                en: 'Breakway and Juggernaut get their abilities and characters start talking to each other.',
-                ja: 'BreakwayとJuggernautのアビリティが登場し、キャラクター同士が会話を始めます。'
-            },
-            groups: [{ items: [
-                ['added', 'Kit completo de Breakway: dos habilidades y su ultimate.', 'Breakway\'s full kit: two abilities and his ultimate.', 'Breakwayの全アビリティ：2つのスキルとアルティメット。'],
-                ['added', 'Primera habilidad de Juggernaut: Ram.', 'Juggernaut\'s first ability: Ram.', 'Juggernautの最初のアビリティ：Ram。'],
-                ['added', 'Sistema de interacciones entre personajes, con voces.', 'A character interaction system with voice lines.', 'ボイス付きのキャラクター掛け合いシステム。'],
-                ['added', 'Nuevo sistema de colisiones.', 'A new collision system.', '新しい衝突システム。'],
-                ['added', 'Nuevo gestor de audio.', 'A new audio manager.', '新しいオーディオマネージャー。'],
-                ['fixed', 'Pantalla de Game Over.', 'The Game Over screen.', 'ゲームオーバー画面を修正。']
-            ] }]
-        },
-        {
-            id: '2026-06-30', date: '2026-06-30',
-            title: { es: 'Nueva base de red e ítems', en: 'New network base and items', ja: '新ネットワーク基盤とアイテム' },
-            summary: {
-                es: 'El juego cambia de motor de red y renueva su sistema de ítems.',
-                en: 'The game switches network engines and renews its item system.',
-                ja: 'ネットワークエンジンを移行し、アイテムシステムを刷新しました。'
-            },
-            groups: [{ items: [
-                ['changed', 'Migración a un nuevo sistema de red (PurrNet).', 'Migration to a new network system (PurrNet).', '新しいネットワークシステム（PurrNet）へ移行。'],
-                ['improved', 'Sistema de ítems optimizado e inventario funcional.', 'An optimized item system and a working inventory.', 'アイテムシステムの最適化とインベントリの実装。'],
-                ['added', 'Nuevo ítem de curación.', 'A new health pickup.', '新しい回復アイテム。'],
-                ['added', 'Nuevas notificaciones en pantalla.', 'New on-screen notifications.', '新しい画面通知。'],
-                ['added', 'Nuevos sonidos de interfaz y pantalla de carga mejorada.', 'New UI sounds and an improved loading screen.', '新しいUIサウンドと改善されたロード画面。'],
-                ['added', 'Escena de créditos.', 'A credits scene.', 'クレジット画面。'],
-                ['fixed', 'Detector de enemigos, barra de vida y menú.', 'Enemy detector, health bar and menu.', '敵検知、体力バー、メニューを修正。']
-            ] }]
-        },
-        {
-            id: '2026-05-07', date: '2026-05-07',
+            id: '0.8.6', version: '0.8.6', date: '2026-05-07',
             badge: 'BETA DEVELOPMENT',
             link: 'patch-beta-development.html',
             title: { es: 'La beta sigue creciendo', en: 'The beta keeps growing', ja: '進化し続けるベータ' },
-            summary: {
-                es: 'Nuevo mapa, Mini Habilidades, la primera motocicleta y una conducción más ágil en combate.',
-                en: 'A new map, Mini Abilities, the first motorcycle and more agile handling in combat.',
-                ja: '新マップ、ミニアビリティ、初のオートバイ、そして戦闘中のより機敏なハンドリング。'
-            },
+            summary: { es: 'Nuevo mapa, Mini Habilidades, la primera motocicleta y una conducción más ágil en combate.', en: 'A new map, Mini Abilities, the first motorcycle and more agile handling in combat.', ja: '新マップ、ミニアビリティ、初のオートバイ、そして戦闘中のより機敏なハンドリング。' },
             groups: [
                 { heading: { es: 'Mapa: Summit Valley', en: 'Map: Summit Valley', ja: 'マップ：サミットバレー' }, items: [
                     ['added', 'Nuevo mapa Summit Valley: una enorme zona suburbana abandonada, el primer contacto de los rebeldes con el exterior.', 'New Summit Valley map: a huge abandoned suburban area, the rebels\' first contact with the outside.', '新マップ「サミットバレー」：反乱軍が初めて外の世界と接触する、広大な廃墟の郊外。'],
@@ -519,7 +456,7 @@
         const visible = releases.map(r => ({ ...r, shown: visibleGroups(r) })).filter(r => r.shown.length);
         root.querySelector('[data-stat="releases"]').textContent = visible.length;
         root.querySelector('[data-stat="changes"]').textContent = visible.reduce((s, r) => s + countItems(r.shown), 0);
-        root.querySelector('[data-stat="latest"]').textContent = visible[0] ? fmtDate(visible[0].date, lang, 'short') : '—';
+        root.querySelector('[data-stat="latest"]').textContent = releases[0].version;
 
         filters.replaceChildren(...['all', 'added', 'improved', 'changed', 'fixed'].map(key => {
             const button = el('button', 'cl-filter', key === 'all' ? t.all : t.types[key]);
@@ -533,7 +470,7 @@
             const li = el('li');
             const a = el('a');
             a.href = `#v-${r.id}`;
-            a.append(el('time', null, fmtDate(r.date, lang, 'short')), el('span', null, r.title[lang]));
+            a.append(el('small', 'cl-index-version', r.version), el('time', null, fmtDate(r.date, lang, 'short')), el('span', null, r.title[lang]));
             li.append(a);
             return li;
         }));
@@ -547,7 +484,7 @@
             const meta = el('div', 'cl-release-meta');
             const time = el('time', 'cl-date', fmtDate(r.date, lang));
             time.dateTime = r.date;
-            meta.append(time);
+            meta.append(el('span', 'cl-version', `${t.version} ${r.version}`), time);
             if (r.badge) meta.append(el('span', 'cl-badge', r.badge));
             meta.append(el('span', 'cl-count', t.changes(countItems(r.shown))));
 
