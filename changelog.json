@@ -1,6 +1,65 @@
 {
   "releases": [
     {
+      "id": "0.9.31",
+      "version": "0.9.31",
+      "date": "2026-11-27",
+      "title": {
+        "es": "Nuevos creditos y version real",
+        "en": "New credits and real version",
+        "ja": "新しいクレジットと正しいバージョン"
+      },
+      "summary": {
+        "es": "Creditos renovados con seccion de testers, el menu muestra la version real y el online solo junta jugadores con la misma version.",
+        "en": "Redesigned credits with a testers section, the menu shows the real version and online only matches players on the same version.",
+        "ja": "テスター欄を加えてクレジットを一新。メニューに正しいバージョンが表示され、オンラインでは同じバージョンのプレイヤー同士だけがマッチします。"
+      },
+      "groups": [
+        {
+          "heading": {
+            "es": "Menu",
+            "en": "Menu",
+            "ja": "メニュー"
+          },
+          "items": [
+            [
+              "improved",
+              "Los creditos tienen un nuevo diseno oscuro con mejores tipografias y se repiten al terminar.",
+              "The credits have a new dark design with better fonts and loop when they finish.",
+              "クレジットが見やすいフォントの新しいダークデザインになり、最後まで流れると最初から繰り返されます。"
+            ],
+            [
+              "added",
+              "Nueva seccion de Testers en los creditos.",
+              "New Testers section in the credits.",
+              "クレジットにテスターの欄を追加しました。"
+            ],
+            [
+              "fixed",
+              "El menu principal muestra la version real del juego en lugar de un numero antiguo.",
+              "The main menu now shows the real game version instead of an old number.",
+              "メインメニューに古い番号ではなく正しいゲームバージョンが表示されるようになりました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Online",
+            "en": "Online",
+            "ja": "オンライン"
+          },
+          "items": [
+            [
+              "fixed",
+              "Las partidas online solo emparejan a jugadores que tienen la misma version del juego.",
+              "Online matches now only pair players who have the same game version.",
+              "オンライン対戦では同じゲームバージョンのプレイヤー同士だけがマッチするようになりました。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.30",
       "version": "0.9.30",
       "date": "2026-11-27",
