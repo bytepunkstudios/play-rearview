@@ -30,10 +30,6 @@
 .cl-release:last-child { margin-bottom:0; border-bottom:0; }
 .cl-release-meta { display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; font:700 .64rem/1.4 Inter,sans-serif; letter-spacing:.14em; text-transform:uppercase; }
 .cl-date { color:#fff; }
-.cl-area { padding:4px 8px; border:1px solid currentColor; }
-.cl-area--game { color:var(--rv-red); }
-.cl-area--web { color:#61dbf0; }
-.cl-area--launcher { color:#f2c14e; }
 .cl-badge { color:#0f1923; background:#f3f4f2; padding:5px 8px; }
 .cl-count { color:#8494a0; }
 .cl-release h2 { margin:18px 0 0; font:700 clamp(2.1rem,3.6vw,3.3rem)/1 Oswald,Impact,sans-serif; letter-spacing:-.015em; text-transform:uppercase; }
