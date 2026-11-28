@@ -1,6 +1,74 @@
 {
   "releases": [
     {
+      "id": "0.9.35",
+      "version": "0.9.35",
+      "date": "2026-11-28",
+      "title": {
+        "es": "Música y menús pulidos",
+        "en": "Music and menu polish",
+        "ja": "音楽とメニューの改善"
+      },
+      "summary": {
+        "es": "La música cambia bien entre menús y escenarios, el chat habla tu idioma, la lista de amigos ya no queda tapada y el Ultimate de Mischief es más sigiloso.",
+        "en": "Music now switches properly between menus and stages, the chat speaks your language, the friends list is no longer hidden, and Mischief's Ultimate is stealthier.",
+        "ja": "メニューとステージ間で音楽が正しく切り替わり、チャットが自分の言語で表示され、フレンドリストが隠れなくなり、Mischiefのアルティメットがよりステルスになりました。"
+      },
+      "groups": [
+        {
+          "heading": {
+            "es": "Música",
+            "en": "Music",
+            "ja": "音楽"
+          },
+          "items": [
+            [
+              "fixed",
+              "La música ya no se queda atascada: la del menú no sigue sonando en Drivers y la del escenario no pasa al menú al salir de la selección de personaje.",
+              "Music no longer gets stuck: the menu track no longer keeps playing in Drivers, and stage music no longer carries over to the menu when leaving character select.",
+              "音楽が切り替わらない問題を修正：メニュー曲がDriversで流れ続けたり、キャラクター選択から戻った際にステージ曲がメニューに残ったりしなくなりました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Héroes",
+            "en": "Heroes",
+            "ja": "ヒーロー"
+          },
+          "items": [
+            [
+              "changed",
+              "Ultimate de Mischief: ya no hay aviso de que te está acechando, ni en pantalla ni con el latido.",
+              "Mischief's Ultimate: there is no longer any warning that you are being stalked, neither on screen nor the heartbeat.",
+              "Mischiefのアルティメット：狙われていることを知らせる警告（画面表示と心音）を削除しました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Online",
+            "en": "Online",
+            "ja": "オンライン"
+          },
+          "items": [
+            [
+              "fixed",
+              "Los mensajes del sistema del chat (quién entra o sale de la sala) se muestran en tu idioma y no en el del anfitrión.",
+              "Chat system messages (who joins or leaves the room) now appear in your language instead of the host's.",
+              "チャットのシステムメッセージ（ルームへの参加・退出）がホストの言語ではなく自分の言語で表示されるようになりました。"
+            ],
+            [
+              "fixed",
+              "La lista de amigos para invitar al grupo ya no aparece detrás de otros menús o salas.",
+              "The friends list for party invites no longer shows up behind other menus or rooms.",
+              "パーティー招待用のフレンドリストが他のメニューやルームの後ろに表示されなくなりました。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.34",
       "version": "0.9.34",
       "date": "2026-11-28",
