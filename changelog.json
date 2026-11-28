@@ -1,6 +1,38 @@
 {
   "releases": [
     {
+      "id": "0.9.33",
+      "version": "0.9.33",
+      "date": "2026-11-27",
+      "title": {
+        "es": "Menús online corregidos",
+        "en": "Online menu fixes",
+        "ja": "オンラインメニューの修正"
+      },
+      "summary": {
+        "es": "Cerrar paneles online ya no te saca de la sala hacia la selección de modo.",
+        "en": "Closing online panels no longer pulls you out of your room to the mode select screen.",
+        "ja": "オンラインのパネルを閉じても、ルームからモード選択画面に飛ばされなくなりました。"
+      },
+      "groups": [
+        {
+          "heading": {
+            "es": "Online",
+            "en": "Online",
+            "ja": "オンライン"
+          },
+          "items": [
+            [
+              "fixed",
+              "Cerrar la lista de amigos para invitar, la búsqueda de Partida rápida u otros paneles online ya no te manda a la pantalla de selección de modo encima de la sala.",
+              "Closing the friend invite list, the Quick Play search or other online panels no longer throws the mode select screen on top of your room.",
+              "招待用のフレンドリスト、クイックプレイの検索、その他のオンラインパネルを閉じても、ルームの上にモード選択画面が表示されなくなりました。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.32",
       "version": "0.9.32",
       "date": "2026-11-27",
