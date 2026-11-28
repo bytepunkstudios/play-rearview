@@ -1,6 +1,104 @@
 {
   "releases": [
     {
+      "id": "0.9.34",
+      "version": "0.9.34",
+      "date": "2026-11-28",
+      "title": {
+        "es": "Online más fluido y chat",
+        "en": "Smoother online and chat",
+        "ja": "より滑らかなオンラインとチャット"
+      },
+      "summary": {
+        "es": "Los demás coches se ven sin retraso, todos ven los mismos efectos que el anfitrión, hay chat en el menú y en partida, y el grupo sigue mejor al líder.",
+        "en": "Other cars no longer look delayed, everyone sees the same effects as the host, there is chat in the menu and in matches, and parties follow their leader better.",
+        "ja": "他の車が遅れて見えなくなり、全員がホストと同じエフェクトを見られます。メニューと試合中にチャットが使え、グループはリーダーにより確実に従います。"
+      },
+      "groups": [
+        {
+          "heading": {
+            "es": "Online",
+            "en": "Online",
+            "ja": "オンライン"
+          },
+          "items": [
+            [
+              "improved",
+              "Los coches de los demás jugadores se ven donde están en ese momento, sin el retraso de la conexión.",
+              "Other players' cars are shown where they are right now, without the connection delay.",
+              "他のプレイヤーの車が、通信の遅れなしで現在の位置に表示されます。"
+            ],
+            [
+              "fixed",
+              "La ultimate de Deadloader ahora se ve y se escucha para todos los jugadores, no solo para el anfitrión.",
+              "Deadloader's ultimate is now seen and heard by every player, not only the host.",
+              "デッドローダーのアルティメットが、ホストだけでなく全プレイヤーに表示・再生されるようになりました。"
+            ],
+            [
+              "fixed",
+              "Sneaky invisible ya no deja ver humo, luces ni efectos de estado sobre su coche.",
+              "An invisible Sneaky no longer gives itself away with smoke, lights or status effects on its car.",
+              "透明化中のスニーキーの車から、煙・ライト・状態異常エフェクトが見えなくなりました。"
+            ],
+            [
+              "added",
+              "Chat online en el menú, en la sala y en partida: pulsa T o Enter (mantén View con mando). Con tu grupo puedes hablar aunque no estéis en una sala.",
+              "Online chat in the menu, in rooms and in matches: press T or Enter (hold View on a controller). You can talk with your party even outside a room.",
+              "メニュー、ルーム、試合中にオンラインチャットが使えます。Tキーまたは Enter（コントローラーはViewを長押し）。ルーム外でもグループと会話できます。"
+            ],
+            [
+              "fixed",
+              "Al volver a buscar partida después de salir del online, la pantalla de búsqueda ya no se queda congelada.",
+              "Searching for a match again after leaving Online no longer freezes the search screen.",
+              "オンラインを離れた後に再びマッチを検索しても、検索画面がフリーズしなくなりました。"
+            ],
+            [
+              "fixed",
+              "Los miembros del grupo ven arriba el aviso de que el líder está buscando partida, estén en el menú que estén.",
+              "Party members now see the banner at the top when the leader is searching for a match, from any menu.",
+              "リーダーがマッチを検索中であることを示すバナーが、どのメニューにいてもグループメンバーの画面上部に表示されます。"
+            ],
+            [
+              "changed",
+              "En un grupo, solo el líder elige el modo: para los demás, Todos contra todos y Team Deathmatch aparecen con candado.",
+              "In a party only the leader picks the mode: for everyone else, Free For All and Team Deathmatch show a padlock.",
+              "グループではリーダーだけがモードを選べます。他のメンバーにはフリー・フォー・オールとチームデスマッチに鍵が表示されます。"
+            ],
+            [
+              "added",
+              "Al salir del online estando en un grupo, el juego pregunta si quieres dejar el grupo.",
+              "Leaving Online while in a party now asks whether you want to leave the party.",
+              "グループに参加中にオンラインを離れると、グループを抜けるか確認されるようになりました。"
+            ],
+            [
+              "changed",
+              "Al quedar eliminado en el online ya no aparece Revancha: solo Espectar y Menú principal. Si estás en un grupo, te pregunta antes de dejarlo.",
+              "When you are eliminated online there is no Rematch any more: only Spectate and Main Menu. In a party, it asks before you leave it.",
+              "オンラインで脱落したときに「リマッチ」は表示されず、「観戦」と「メインメニュー」だけになりました。グループ参加中は、抜ける前に確認されます。"
+            ],
+            [
+              "changed",
+              "Mientras buscas partida puedes recorrer los demás menús y pantallas, como Pilotos, sin que se cancele la búsqueda, con el aviso siempre arriba. Los otros modos de juego quedan bloqueados hasta que la canceles.",
+              "While searching for a match you can browse the other menus and screens, such as Drivers, without cancelling the search, with the banner always on top. Other game modes stay locked until you cancel it.",
+              "マッチ検索中も、ドライバー画面など他のメニューや画面を検索をキャンセルせずに見られ、上部のバナーは常に表示されます。他のゲームモードは検索をキャンセルするまでロックされます。"
+            ],
+            [
+              "fixed",
+              "Los autos ya no flotan en Drivers ni en el garaje de selección después de jugar o buscar partida online.",
+              "Cars no longer float in Drivers or in the selection garage after playing or searching online.",
+              "オンラインでプレイ・マッチ検索した後、ドライバー画面や選択ガレージで車が浮かなくなりました。"
+            ],
+            [
+              "fixed",
+              "La partida encontrada ya empieza aunque estés en Drivers u otra pantalla fuera del menú.",
+              "A found match now starts even if you are in Drivers or another screen outside the menu.",
+              "ドライバー画面などメニュー外にいても、見つかったマッチが開始されるようになりました。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.33",
       "version": "0.9.33",
       "date": "2026-11-27",
