@@ -1,6 +1,170 @@
 {
   "releases": [
     {
+      "id": "0.9.32",
+      "version": "0.9.32",
+      "date": "2026-11-27",
+      "title": {
+        "es": "Grupos con amigos online",
+        "en": "Online parties with friends",
+        "ja": "フレンドとオンラインパーティー"
+      },
+      "summary": {
+        "es": "Forma un grupo con hasta 5 amigos de Steam y entren juntos a Partida rápida; además, SIGUIENTE tras cada partida rápida, caídas con transición, humo de misiles en online y textos que respetan tu idioma.",
+        "en": "Team up with up to 5 Steam friends and jump into Quick Play together; plus NEXT after each Quick Play match, fall transitions, missile smoke online and texts that follow your language.",
+        "ja": "Steamのフレンド最大5人とパーティーを組んで一緒にクイックプレイへ。さらにクイックプレイ後の「次へ」、落下時の演出、オンラインのミサイルの煙、言語設定に沿った文言を追加・修正。"
+      },
+      "groups": [
+        {
+          "heading": {
+            "es": "Online",
+            "en": "Online",
+            "ja": "オンライン"
+          },
+          "items": [
+            [
+              "added",
+              "Grupos: en Online, junto a tu perfil aparece un botón + para invitar hasta 5 amigos de Steam; sus fotos se muestran a tu izquierda.",
+              "Parties: in Online, a + button next to your profile invites up to 5 Steam friends, and their pictures show up to your left.",
+              "パーティー：オンラインでプロフィールの横の＋ボタンからSteamのフレンドを最大5人招待でき、左側にフレンドのアイコンが並びます。"
+            ],
+            [
+              "added",
+              "El líder del grupo busca en Partida rápida y todo el grupo entra a la misma partida (y al mismo equipo cuando hay sitio).",
+              "The party leader searches Quick Play and the whole party joins the same match (and the same team when there is room).",
+              "パーティーリーダーがクイックプレイを検索すると、パーティー全員が同じ試合に参加します（空きがあれば同じチームに）。"
+            ],
+            [
+              "added",
+              "El líder puede pasar el liderazgo o sacar a alguien del grupo, y aceptar una invitación sin estar online te ofrece conectarte.",
+              "The leader can hand over leadership or remove someone, and accepting an invite while offline offers to take you online.",
+              "リーダーはリーダー権の移譲やメンバーの除外ができ、オフライン中に招待を受けるとオンライン接続を案内します。"
+            ],
+            [
+              "fixed",
+              "Conducir online ya no da tirones al girar (también como anfitrión): el movimiento se ve tan fluido como offline.",
+              "Driving online no longer stutters when turning (also as the host): movement now looks as smooth as offline.",
+              "オンラインで旋回時にカクつく問題を修正しました（ホストでも発生）。オフラインと同じくらい滑らかに動きます。"
+            ],
+            [
+              "fixed",
+              "Al quedarte sin vidas en online ahora aparece la pantalla de ELIMINADO con el botón para espectar; antes la cámara se quedaba quieta sin ninguna opción.",
+              "Running out of lives online now shows the ELIMINATED screen with the Spectate button; before, the camera just froze with no options.",
+              "オンラインでライフがなくなると「ELIMINATED」画面と観戦ボタンが表示されるようになりました。以前はカメラが止まったまま何も操作できませんでした。"
+            ],
+            [
+              "fixed",
+              "En online ya no se puede bajar del vehículo cuando la salida libre está desactivada (igual que offline); solo la Huida de emergencia te saca.",
+              "Online you can no longer get out of the vehicle when free exits are off (same as offline); only Emergency Escape gets you out.",
+              "オンラインでも自由降車がオフのときは車両から降りられなくなりました（オフラインと同じ）。降りられるのは緊急脱出のときだけです。"
+            ],
+            [
+              "fixed",
+              "El humo y las llamas de los misiles montados en las torretas vuelven a verse en online, para el anfitrión y para los demás.",
+              "Smoke and flames on the missiles mounted on the turrets show up again online, for the host and everyone else.",
+              "オンラインで、タレットに装填されたミサイルの煙と炎がホストにも他のプレイヤーにも再び表示されるようになりました。"
+            ],
+            [
+              "fixed",
+              "Caer al vacío en online ahora tiene transición como offline: la cámara te ve caer, la pantalla funde a negro y reapareces en un punto seguro.",
+              "Falling off the map online now has a transition like offline: the camera watches you fall, the screen fades to black and you come back at a safe spot.",
+              "オンラインでマップ外に落下したとき、オフラインと同じ演出になりました。カメラが落下を映し、暗転してから安全な場所に戻ります。"
+            ],
+            [
+              "changed",
+              "Al terminar una partida de Partida rápida el botón dice SIGUIENTE y te devuelve a buscar otra partida del mismo modo, en lugar de ofrecer revancha.",
+              "After a Quick Play match the button now says NEXT and takes you back to search for another match of the same mode, instead of offering a rematch.",
+              "クイックプレイの試合後、ボタンは「次へ」になり、リマッチではなく同じモードの次の試合の検索に戻ります。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Inicio de sesión",
+            "en": "Sign-in",
+            "ja": "サインイン"
+          },
+          "items": [
+            [
+              "improved",
+              "Nuevas animaciones al iniciar sesión: indicador giratorio, barra de progreso y transición suave al menú.",
+              "New sign-in animations: a spinner, a progress bar and a smooth transition into the menu.",
+              "新しいサインインアニメーション：回転インジケーター、プログレスバー、メニューへのスムーズな切り替え。"
+            ],
+            [
+              "changed",
+              "Se quitaron los selectores de idioma y región de la pantalla de inicio de sesión.",
+              "Removed the language and region selectors from the sign-in screen.",
+              "サインイン画面から言語と地域の選択を削除しました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Equipos",
+            "en": "Teams",
+            "ja": "チーム"
+          },
+          "items": [
+            [
+              "improved",
+              "El menú de equipos (offline y online) muestra en grande en qué equipo estás, resalta tu equipo y avisa con un destello al cambiar.",
+              "The team menu (offline and online) shows your team in big letters, highlights it and flashes when you switch.",
+              "チームメニュー（オフライン・オンライン）で所属チームを大きく表示・強調し、切り替え時にはフラッシュで知らせます。"
+            ],
+            [
+              "added",
+              "En Duelo por equipos offline ahora puedes cambiar de equipo desde la sala con los botones de cada equipo.",
+              "In offline Team Deathmatch you can now switch teams from the lobby with each team's button.",
+              "オフラインのチームデスマッチで、ロビーの各チームボタンからチームを切り替えられるようになりました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Inicio de partida",
+            "en": "Match start",
+            "ja": "試合開始"
+          },
+          "items": [
+            [
+              "changed",
+              "Online, los últimos segundos antes de empezar se muestran con una cuenta regresiva grande; offline ya no hay espera: eliges héroe y entras con un fundido.",
+              "Online, the last seconds before the start show a big countdown; offline there is no wait anymore: pick a hero and fade straight in.",
+              "オンラインでは開始直前の数秒を大きなカウントダウンで表示。オフラインは待ち時間なしで、ヒーローを選ぶとフェードしてすぐ始まります。"
+            ],
+            [
+              "improved",
+              "Fundido a negro al pasar de la selección de héroe al escenario y al reaparecer tras morir en online.",
+              "Fade to black when going from hero select to the stage and when respawning after dying online.",
+              "オンラインでヒーロー選択からステージへ移るときと、倒されて復活するときに暗転が入るようになりました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Idioma",
+            "en": "Language",
+            "ja": "言語"
+          },
+          "items": [
+            [
+              "fixed",
+              "La pantalla de resultados, los avisos para entrar y salir del vehículo, varios textos de equipos y del guardado ahora salen en el idioma elegido en vez de en inglés.",
+              "The results screen, the get in and get out vehicle prompts, and several team and save texts now use your chosen language instead of always English.",
+              "リザルト画面、車両の乗り降り表示、チームやセーブ関連のいくつかの文言が、常に英語ではなく選択した言語で表示されるようになりました。"
+            ],
+            [
+              "fixed",
+              "El teclado en pantalla del mando y las tarjetas de Entrenamiento ya no muestran textos en español cuando el juego está en inglés.",
+              "The gamepad on-screen keyboard and the Training cards no longer show Spanish text when the game is set to English.",
+              "ゲームパッド用のスクリーンキーボードとトレーニングのカードで、英語設定なのにスペイン語が表示される問題を修正しました。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.31",
       "version": "0.9.31",
       "date": "2026-11-27",
