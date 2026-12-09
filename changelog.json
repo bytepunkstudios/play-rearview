@@ -1,6 +1,911 @@
 {
   "releases": [
     {
+      "id": "0.9.37",
+      "version": "0.9.37",
+      "date": "2026-12-08",
+      "title": {
+        "es": "Morrigan desbloqueable y más skins",
+        "en": "Unlockable Morrigan and more skins",
+        "ja": "Morriganアンロックと新スキン"
+      },
+      "summary": {
+        "es": "Torneo cooperativo, Zhaak y Morrigan online, Morrigan se gana en Endurance, nuevas skins y una cámara que ya no atraviesa paredes.",
+        "en": "Co-op tournament, Zhaak and Morrigan online, Morrigan earned in Endurance, new skins and a camera that no longer clips through walls.",
+        "ja": "協力トーナメント、ZhaakとMorriganのオンライン対応、エンデュランスでMorriganを獲得、新スキン、壁をすり抜けないカメラ。"
+      },
+      "groups": [
+        {
+          "heading": {
+            "es": "Héroes",
+            "en": "Heroes",
+            "ja": "ヒーロー"
+          },
+          "items": [
+            [
+              "added",
+              "Nueva habilidad definitiva de Morrigan, Cadenas de Almas: se eleva sobre su coche y encadena a cada enemigo que se acerca, dañándolo y ralentizándolo; al final, las cadenas estallan, aturden y lanzan por los aires a los encadenados. Mientras dura, ningún aturdimiento eléctrico puede interrumpirla, y los encadenados quedan muy ralentizados. Además, se cura un poco con el daño que hacen sus cadenas. Por cada cadena viajan orbes de energía hacia ella, como si absorbiera la vida del enemigo, con su sonido.",
+              "Morrigan's new ultimate, Soul Chains: she rises above her car and chains every enemy that gets close, damaging and slowing them; at the end the chains burst, stunning and launching everyone still bound. While it lasts, no shock stun can interrupt her, and chained enemies are heavily slowed. She also heals a little from the damage her chains deal. Energy orbs travel along each chain to her, as if absorbing the enemy's life, with their own sound.",
+              "モリガンの新アルティメット「ソウルチェイン」：車の上に浮かび上がり、近づいた敵を鎖でつないでダメージを与え減速させる。最後に鎖が炸裂し、つながれた敵をスタンさせて吹き飛ばす。 発動中はショックによるスタンを受けず、鎖でつながれた敵は大きく減速します。 さらに、鎖が与えたダメージで少し回復します。 各鎖を伝ってエネルギーの球が彼女へ流れ、敵の生命を吸い取るような演出と効果音が加わりました。"
+            ],
+            [
+              "added",
+              "Nueva habilidad E de Morrigan, Revivir: al morir, pulsa E antes de que aparezca la killcam : tu cuerpo, poseído por un aura roja oscura, vuela de vuelta al coche mientras se rearma donde cayó, y vuelves a sentarte al volante con la mitad de la vida. También funciona con aliados: pulsa E cerca de un aliado caído para revivirlo; tu coche frena, se gira hacia él y se queda quieto hasta que vuelva. Un alma azul flota sobre los aliados que puedes revivir.",
+              "Morrigan's new E, Revive: after dying, press E before the killcam shows up : your body, possessed by a dark-red aura, flies back to the car as it rebuilds where it fell, and you get back behind the wheel with half your health. It also works on allies: press E near a fallen ally to revive them; your car brakes, turns to face them and stays still until they are back. A blue soul floats over allies you can revive.",
+              "モリガンの新Eスキル「蘇生」：倒された後、キルカメラが始まる前にEを押すと、暗赤色のオーラに憑かれた体が、その場で組み直される車へ飛んで戻り、体力半分で再び運転席に座る。味方にも使えます：倒れた味方の近くでEを押すと蘇生し、自分の車は減速して味方のほうを向き、味方が戻るまで動きません。蘇生できる味方の上には青い魂が浮かびます。"
+            ],
+            [
+              "added",
+              "Nueva habilidad Q de Morrigan, Lápida: abre las compuertas del techo y alza una lápida; apunta con la trayectoria en pantalla y pulsa F para lanzarla. Levita con un aura roja oscura, persigue ligeramente al enemigo, gira envuelta en energía, se desliza, rebota en las paredes y explota en una gran explosión que envenena. Pulsa Q otra vez para guardarla.",
+              "Morrigan's new Q, Tombstone: the roof hatches open and a tombstone rises; aim with the on-screen arc and press F to throw it. It levitates with a dark-red aura, lightly homes in on enemies, spins wrapped in energy, slides, bounces off walls and bursts in a huge, poisoning explosion. Press Q again to put it away.",
+              "モリガンの新Qスキル「墓石」：屋根のハッチが開いて墓石がせり上がり、表示される軌道で狙ってFで投げる。暗赤色のオーラをまとって浮遊し、敵をゆるやかに追尾し、エネルギーに包まれて回転しながら滑り、壁で跳ね返り、毒をまき散らす大爆発を起こす。もう一度Qでしまえる。"
+            ],
+            [
+              "added",
+              "Zhaak ahora es un piloto desbloqueable: vence al Paladín, el jefe final del Torneo, con 3 pilotos distintos. Al lograrlo, Zhaak aparece como retador al salir de los resultados: gánale en un 1 contra 1 en Vanguard para desbloquearlo; si pierdes, puedes reintentarlo desde Misiones.",
+              "Zhaak is now an unlockable driver: defeat the Paladin, the Tournament's final boss, with 3 different drivers. Then Zhaak shows up as a challenger when you leave the results: beat him in a 1 vs 1 on Vanguard to unlock him; if you lose, retry from Missions.",
+              "ザークがアンロック式のドライバーになりました。トーナメントの最終ボス「パラディン」を3人の異なるドライバーで倒すと、結果画面を出たあとにザークが挑戦者として現れます。ヴァンガードでの1対1に勝つと解放され、負けてもミッション画面から再挑戦できます。"
+            ],
+            [
+              "changed",
+              "La ropa de Zhaak ahora es gris en lugar de verde.",
+              "Zhaak's clothing is now gray instead of green.",
+              "ザークの服が緑からグレーに変わりました。"
+            ],
+            [
+              "added",
+              "El conductor de Zhaak levita con los brazos abiertos entre las orugas, como si las controlara con magnetismo, y al avanzar pasa suavemente a una animación de correr.",
+              "Zhaak's driver now levitates with arms spread between the tracks, as if controlling them with magnetism, and smoothly switches to a running animation when the vehicle moves.",
+              "アクセルのドライバーが、両腕を広げてキャタピラの間に浮かび、磁力で操っているような姿になります。車両が動くと、なめらかに走るアニメーションへ切り替わります。"
+            ],
+            [
+              "improved",
+              "Zhaak ahora rueda sobre orugas animadas: los tacos giran con la velocidad del vehículo y la oruga interior va más lenta en las curvas.",
+              "Zhaak now rolls on animated tracks: the treads turn with the vehicle speed and the inner track runs slower in turns.",
+              "アクセルのタイヤがアニメーションするキャタピラになりました。車速に合わせて履帯が回り、カーブでは内側の履帯が遅くなります。"
+            ],
+            [
+              "improved",
+              "Juggernaut: con el mando, el stick derecho levanta el escudo al frente y gira el camión con él, igual que con el ratón.",
+              "Juggernaut: on a gamepad, the right stick raises the shield in front and turns the truck with it, just like the mouse.",
+              "ジャガーノート:ゲームパッドでは右スティックで前方にシールドを構え、マウスと同じようにトラックごと向きを変えられます。"
+            ],
+            [
+              "changed",
+              "Las ultimates se cargan más despacio: menos carga por daño hecho y recibido, carga pasiva más lenta y menos bonificación de las habilidades.",
+              "Ultimates charge more slowly: less charge from damage dealt and taken, slower passive charge and smaller ability bonuses.",
+              "アルティメットのチャージ速度を低下:与ダメージ・被ダメージによるチャージ、自然チャージ、スキルによるボーナスを減少しました。"
+            ],
+            [
+              "changed",
+              "El objeto de Ultimate ahora carga el 50% en vez de llenarla entera.",
+              "The Ultimate pickup now grants 50% charge instead of a full ultimate.",
+              "アルティメットアイテムはゲージを満タンではなく50%チャージするようになりました。"
+            ],
+            [
+              "changed",
+              "Briggs: el rayo de Predator Strike tiene mucho menos alcance, hace menos daño y se mueve más lento, así que se puede esquivar.",
+              "Briggs: Predator Strike's beam has a much smaller area, deals less damage and moves slower, so it can be dodged.",
+              "ブリッグス:プレデターストライクのビームの範囲を大幅に縮小し、ダメージと移動速度を下げて回避可能にしました。"
+            ],
+            [
+              "changed",
+              "Briggs: el láser de la Mina Orbital cubre un área más pequeña.",
+              "Briggs: Orbital Mine's laser covers a smaller area.",
+              "ブリッグス:オービタルマインのレーザー範囲を縮小しました。"
+            ],
+            [
+              "improved",
+              "Makoto: al atacar con la katana la moto sigue al objetivo y avanza un poco con cada corte, sin rebotar hacia atrás al tocarlo.",
+              "Makoto: while slashing with the katana the bike tracks the target and lunges a little with each cut, without bouncing back on contact.",
+              "マコト:刀で攻撃中はバイクがターゲットを追尾し、斬撃ごとに少し踏み込みます。接触しても後ろに弾かれなくなりました。"
+            ],
+            [
+              "improved",
+              "Makoto: la estocada de la Q lanza la moto hacia el enemigo cercano.",
+              "Makoto: the Q thrust now drives the bike into the nearby enemy.",
+              "マコト:Qの突きで近くの敵に向かってバイクが踏み込むようになりました。"
+            ],
+            [
+              "changed",
+              "Makoto: el alcance de la katana sube un poco.",
+              "Makoto: katana reach slightly increased.",
+              "マコト:刀のリーチを少し伸ばしました。"
+            ],
+            [
+              "added",
+              "Zhaak estrena su habilidad Q, Ola de chatarra: sus orugas se juntan, aparece chatarra pegada a su alrededor y, tras una breve carga, la suelta sola en una onda expansiva visible en el suelo y en el aire. Daña en área, lanza la chatarra (que también hiere) y hace volcar a los vehículos. El conductor de Zhaak también tiene una nueva animación de reposo.",
+              "Zhaak gets his Q ability, Scrap Wave: his treads pull together, scrap sticks around him and, after a short charge, he releases it automatically in a shockwave visible on the ground and in the air. It deals area damage, flings the scrap (which also hurts) and flips vehicles. Zhaak's driver also has a new idle animation.",
+              "ザークにQアビリティ「スクラップウェーブ」を追加。キャタピラが寄り合い、周囲にスクラップが張り付き、短いチャージの後に自動で地面と空中に広がる衝撃波として放たれます。範囲ダメージを与え、スクラップ(当たるとダメージ)を飛ばし、車両を横転させます。 ザークのドライバーの待機アニメーションも新しくなりました。"
+            ],
+            [
+              "fixed",
+              "Los vehículos lanzados por explosiones y habilidades ahora se enderezan solos: ya no se quedan de lado, boca abajo ni apoyados sobre dos ruedas. Al volver a apoyarse en las ruedas ya no patinan durante mucho tiempo.",
+              "Vehicles launched by explosions and abilities now right themselves: they no longer stay on their side, upside down or balanced on two wheels. Once back on their wheels they no longer slide for a long time.",
+              "爆発やアビリティで吹き飛ばされた車両が自動的に起き上がるように。横倒し、逆さま、2輪立ちのまま動けなくなることがなくなりました。 車輪で着地した後に長く滑り続けることもなくなりました。"
+            ],
+            [
+              "changed",
+              "Los misiles de Sgt. Briggs (Q) y el Super Misil ahora lanzan y hacen volcar a los vehículos que alcanzan, más fuerte cuanto más directo sea el impacto.",
+              "Sgt. Briggs' Q missiles and the Super Missile now launch and flip the vehicles they hit, harder the more direct the hit.",
+              "ブリッグス軍曹のQミサイルとスーパーミサイルが、命中した車両を吹き飛ばして横転させます。直撃ほど強力です。"
+            ],
+            [
+              "added",
+              "Zhaak estrena su habilidad E, Lanzar vehículo: eleva al vehículo enemigo más cercano con su magnetismo y lo lanza hacia donde mira; si choca contra una pared o estructura durante el vuelo, recibe muchísimo más daño. Con animaciones propias y partículas de chispas, polvo y estela.",
+              "Zhaak gets his E ability, Throw Vehicle: his magnetism lifts the nearest enemy vehicle and hurls it where he is aiming; if it slams into a wall or structure mid-flight it takes far more damage. Comes with its own animations and spark, dust and trail particles.",
+              "ザークにEアビリティ「ビークルスロー」を追加。磁力で最も近い敵車両を持ち上げ、向いている方向へ投げ飛ばします。飛行中に壁や構造物に激突すると、はるかに大きなダメージを受けます。専用アニメーションと、火花・砂煙・軌跡のパーティクル付き。"
+            ],
+            [
+              "added",
+              "Las habilidades de Zhaak tienen efectos de sonido: carga y explosión de la onda de chatarra, levitar y lanzar el vehículo, y el golpe contra paredes y suelo.",
+              "Zhaak's abilities now have sound effects: charging and blasting the scrap wave, lifting and throwing the vehicle, and the impact against walls and the ground.",
+              "ザークのアビリティに効果音を追加。スクラップウェーブのチャージと爆発、車両の浮上と投擲、壁や地面への衝突音が鳴ります。"
+            ],
+            [
+              "added",
+              "Zhaak estrena su ultimate, Flujo gravitatorio: se eleva, levanta a todos los vehículos enemigos de un círculo frente a él, los deja aturdidos en el aire y los estrella contra el suelo con una fuerza brutal (el 70 % de su vida actual, mínimo 170), con ondas de humo, chispas y temblor de cámara. Cuando el ultimate está listo, una marca en el suelo muestra la zona que afectará. Su barra de ultimate se carga más despacio.",
+              "Zhaak gets his ultimate, Gravity Flux: he rises, lifts every enemy vehicle in a circle in front of him, stuns them in mid-air and slams them into the ground with brutal force (70% of their current health, minimum 170), with smoke waves, sparks and camera shake. When the ultimate is ready, a marker on the ground shows the area it will affect. His ultimate meter charges more slowly.",
+              "ザークにアルティメット「グラビティフラックス」を追加。自身が浮上し、前方の円形範囲にいる敵車両をすべて持ち上げて空中で気絶させ、地面に叩きつけます(現在の体力の70%、最低170ダメージ)。煙の衝撃波、火花、画面の揺れ付き。 アルティメットが使用可能なとき、効果範囲が地面に表示されます。 アルティメットゲージの溜まり方は緩やかです。"
+            ],
+            [
+              "fixed",
+              "El vehículo de Zhaak ahora levanta polvo y humo de derrape: salen a lo largo de toda la longitud de sus orugas.",
+              "Zhaak's vehicle now kicks up dust and skid smoke, emitted along the full length of its treads.",
+              "ザークの車両が砂煙とドリフトの煙を出すようになりました。キャタピラの全長に沿って発生します。"
+            ],
+            [
+              "fixed",
+              "La Q de Storm ya no atraviesa paredes y, en rampas o pendientes, el rayo sigue la dirección hacia donde conduce el coche.",
+              "Storm's Q no longer passes through walls and, on ramps or slopes, the bolt follows the direction the car is driving.",
+              "ストームのQが壁を通り抜けなくなり、スロープでは車が向いている方向に沿って稲妻が走ります。"
+            ],
+            [
+              "added",
+              "Nueva pasiva de Morrigan, Almas: cuando ella o su equipo elimina a un enemigo, aparece un alma donde cayó. Las almas se oyen a su alrededor; se recogen solas al pasar cerca, o pulsa E para atraer las de más lejos: te cura, el exceso se convierte en un escudo permanente (hasta la mitad de tu vida) que dura hasta que lo gastes o mueras y con escudo curas a los aliados heridos cercanos. Cada alma suma daño y probabilidad de crítico hasta que mueras, y un contador junto a tu barra de vida muestra cuántas llevas, y con muchas almas tu coche brilla con un aura roja.",
+              "New Morrigan passive, Souls: when she or her team takes out an enemy, a soul appears where it fell. You can hear souls nearby; they are collected automatically as you drive past, or press E to pull in farther ones: it heals you, extra healing becomes a permanent shield (up to half your health) that lasts until spent or you die, and while shielded you heal nearby wounded allies. Each soul adds damage and critical chance until you die, and a counter by your health bar shows how many you have, and with many souls your car glows with a red aura.",
+              "モリガンの新パッシブ「魂」：彼女か味方が敵を倒すと、その場所に魂が現れます。魂は周囲で音を発します。近くを通ると自動で、Eを押すと遠くの魂も引き寄せて体力が回復し、余剰分は永続シールド（最大体力の半分まで、使い切るか倒されるまで持続）になります。シールド中は近くの負傷した味方を回復します。魂を集めるごとに倒されるまでダメージとクリティカル率が上がり、体力バーの横のカウンターで数を確認できます。、魂が多いと車が赤いオーラを放ちます。"
+            ],
+            [
+              "changed",
+              "Las ultimates de todos los héroes se cargan más despacio (alrededor de un 40% menos por daño hecho, recibido y carga pasiva); la de Morrigan, mucho más.",
+              "Every hero's ultimate now charges more slowly (about 40% less from damage dealt, damage taken and passive charge); Morrigan's much more so.",
+              "全ヒーローのアルティメットのチャージが遅くなりました（与ダメージ・被ダメージ・自然チャージが約40%減少）。モリガンは特に大幅に遅くなっています。"
+            ],
+            [
+              "changed",
+              "Morrigan: las almas curan mucho más (el doble) y su escudo de almas cura a los aliados heridos mucho más rápido.",
+              "Morrigan: souls now heal about twice as much and her soul shield heals wounded allies much faster.",
+              "モリガン：魂による回復量が約2倍になり、魂のシールドで負傷した味方をはるかに速く回復します。"
+            ],
+            [
+              "improved",
+              "Welfare: en partidas por equipos, su rayo cura automáticamente al aliado más herido cercano sin necesidad de pulsar Q.",
+              "Welfare: in team games, its beam now automatically heals the most wounded nearby ally without pressing Q.",
+              "ウェルフェア:チーム戦では、Qを押さなくても近くで最も負傷した味方をビームが自動で回復します。"
+            ],
+            [
+              "improved",
+              "Todas las habilidades tienen ahora un nombre propio y una descripción completa en español e inglés, y cada héroe tiene sus estadísticas de daño, velocidad y armadura ajustadas a su estilo.",
+              "Every ability now has its own name and a full description in English and Spanish, and each hero's damage, speed and armor stats are tuned to their playstyle.",
+              "すべてのアビリティに固有の名前と、英語・スペイン語の詳しい説明が付きました。各ヒーローのダメージ・速度・装甲のステータスも持ち味に合わせて調整されています。"
+            ],
+            [
+              "added",
+              "Nuevas skins de vehículo para Morrigan (incluida Requiem, inspirada en un coche fúnebre) y para Zhaak.",
+              "New vehicle skins for Morrigan (including Requiem, inspired by a hearse) and for Zhaak.",
+              "MorriganとZhaakに新しい車両スキンが登場（霊柩車をモチーフにしたRequiemを含む）。"
+            ],
+            [
+              "added",
+              "Nueva skin Grand Prix para Storm, inspirada en un monoplaza de carreras clásico.",
+              "New Grand Prix skin for Storm, inspired by a classic open-wheel racer.",
+              "Stormに、クラシックなフォーミュラカーをモチーフにした新スキン「Grand Prix」を追加。"
+            ],
+            [
+              "changed",
+              "Morrigan ahora se desbloquea: llega a la oleada 5 de Endurance Waves y, al terminar la partida, te reta a un 1 vs 1. Si pierdes, tendrás que volver a llegar a la oleada 5.",
+              "Morrigan is now unlockable: reach wave 5 of Endurance Waves and she challenges you to a 1 vs 1 when the run ends. Lose it and you have to reach wave 5 again.",
+              "Morriganがアンロック制に。エンデュランス・ウェーブでウェーブ5に到達すると、終了後に1vs1で挑んでくる。負けたらもう一度ウェーブ5を目指そう。"
+            ],
+            [
+              "fixed",
+              "Storm y Rumbler ahora tienen animaciones de reposo en Drivers y en la selección de personaje, y Zhaak flota con su pose de levitación.",
+              "Storm and Rumbler now have idle animations in Drivers and on the character select screen, and Zhaak hovers in his levitation pose.",
+              "ドライバーズとキャラクター選択画面で、StormとRumblerにアイドルアニメーションが付き、Zhaakは浮遊ポーズになりました。"
+            ],
+            [
+              "changed",
+              "Morrigan, Q: el ataúd ya no pierde velocidad al rebotar, gana un poco con cada rebote y, aunque rebote, persigue a los enemigos cercanos.",
+              "Morrigan's Q: the coffin no longer loses speed when it bounces, gains a little with each bounce and keeps chasing nearby enemies even after bouncing.",
+              "Morrigan Q:棺はバウンドしても減速せず、バウンドごとに少し加速し、バウンド後も近くの敵を追尾します。"
+            ],
+            [
+              "added",
+              "Morrigan lanza sola dos cadenas hacia delante: una drena al enemigo y otra cura al aliado herido. Cuanto más tiempo sujeta al enemigo, más daño hace. Cada cadena sale de un resplandor en su coche.",
+              "Morrigan now fires two chains forward on her own: one drains an enemy, the other heals a hurt ally. The longer she holds an enemy, the harder it hits. Each chain starts from a glow on her car.",
+              "Morriganは前方に2本の鎖を自動で放ちます。1本は敵から吸収し、もう1本は負傷した味方を回復します。敵をつなぎ続けるほどダメージが上がります。鎖は車の光から伸びます。"
+            ],
+            [
+              "added",
+              "Morrigan estrena iconos de habilidad. La E cambia según drenar, curar o revivir.",
+              "Morrigan gets new ability icons. Her E changes for drain, heal or revive.",
+              "モリガンのスキルアイコンを追加。Eは吸収・回復・蘇生で切り替わります。"
+            ],
+            [
+              "improved",
+              "Morrigan: la guía para lanzar el ataúd es una línea de puntos con un anillo en el suelo, más fácil de leer.",
+              "Morrigan: the coffin throw guide is now a dotted line with a ring on the ground, easier to read.",
+              "Morrigan:棺を投げるガイドが点線と地面のリングになり、見やすくなりました。"
+            ],
+            [
+              "improved",
+              "Zhaak: Lanzar vehículo luce más pulido, con un efecto de telequinesis sutil.",
+              "Zhaak: Throw Vehicle gets a cleaner, subtler telekinesis effect.",
+              "Zhaak:「車両投げ」のテレキネシス演出をより洗練された控えめな見た目に。"
+            ],
+            [
+              "improved",
+              "Zhaak: Flujo gravitatorio deja ondas de gravedad en el suelo y escombros flotando.",
+              "Zhaak: Gravity Flux ripples the ground and sets debris floating.",
+              "Zhaak:「重力フラックス」で地面に重力の波紋が広がり、破片が宙に浮くように。"
+            ],
+            [
+              "improved",
+              "Las habilidades con varios modos muestran cada modo con su icono.",
+              "Abilities with several modes now list each one with its own icon.",
+              "複数モードを持つアビリティは、各モードをアイコン付きで表示します。"
+            ],
+            [
+              "fixed",
+              "La E de Morrigan explica por fin sus cadenas de drenaje y curación.",
+              "Morrigan’s E finally explains her drain and healing chains.",
+              "MorriganのEに、吸収と回復のチェーンの説明を追加。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Controles",
+            "en": "Controls",
+            "ja": "操作"
+          },
+          "items": [
+            [
+              "added",
+              "Cada acción admite hasta cuatro teclas o botones distintos a la vez.",
+              "Every action can have up to four different keys or buttons at once.",
+              "各操作に最大4つのキーやボタンを同時に割り当てられます。"
+            ],
+            [
+              "added",
+              "Combinaciones de hasta tres teclas o botones para cualquier acción, por ejemplo Triángulo + Círculo o Mayús + clic derecho.",
+              "Combos of up to three keys or buttons for any action, such as Triangle + Circle or Shift + Right Click.",
+              "最大3つのキーやボタンの同時押しをどの操作にも設定できます(例:△+○、Shift+右クリック)。"
+            ],
+            [
+              "improved",
+              "Todos los botones del mando se pueden reasignar libremente, incluidos gatillos, cruceta, sticks y Start/Select.",
+              "Every gamepad button can be freely reassigned, including triggers, D-pad, sticks and Start/Select.",
+              "トリガー、十字キー、スティック、スタート/セレクトを含むゲームパッドの全ボタンを自由に再設定できます。"
+            ],
+            [
+              "improved",
+              "El menú de controles muestra todas las acciones, incluidas salto, chat, chat de equipo, pausa, interactuar, marcador, primera persona y cambiar de hombro.",
+              "The controls menu now lists every action, including jump, chat, team chat, pause, interact, scoreboard, first person and swap shoulder.",
+              "操作設定メニューに、ジャンプ、チャット、チームチャット、ポーズ、インタラクト、スコアボード、一人称視点、肩の切り替えを含む全操作が表示されるようになりました。"
+            ],
+            [
+              "improved",
+              "Al mantener una combinación ya no se activan también las acciones de sus botones sueltos (por ejemplo, saltar con LB + RB no cambia de arma).",
+              "Holding a combo no longer also triggers the actions of its single buttons (for example, jumping with LB + RB no longer switches weapons).",
+              "同時押しをしても、それぞれのボタン単体の操作が同時に発動しなくなりました(例:LB+RBのジャンプで武器が切り替わらない)。"
+            ],
+            [
+              "fixed",
+              "El salto a pie mostraba y usaba la tecla equivocada según el dispositivo, y el chat no se podía reasignar.",
+              "On-foot jump showed and used the wrong input depending on the device, and the chat key could not be reassigned.",
+              "徒歩時のジャンプでデバイスによって誤った入力が表示・使用される問題と、チャットキーを変更できない問題を修正しました。"
+            ],
+            [
+              "added",
+              "Con mando ya se puede ver el marcador (cruceta abajo), interactuar (R3) y cambiar de hombro a pie (cruceta arriba).",
+              "Gamepads can now open the scoreboard (D-pad down), interact (R3) and swap shoulder on foot (D-pad up).",
+              "ゲームパッドでスコアボード(十字キー下)、インタラクト(R3)、徒歩時の肩の切り替え(十字キー上)が使えるようになりました。"
+            ],
+            [
+              "added",
+              "El juego reconoce mandos de PlayStation, Xbox, Nintendo Switch y Steam Deck y muestra los iconos de sus botones en el menú de controles.",
+              "The game recognizes PlayStation, Xbox, Nintendo Switch and Steam Deck controllers and shows their button icons in the controls menu.",
+              "PlayStation、Xbox、Nintendo Switch、Steam Deckのコントローラーを認識し、操作設定メニューにそれぞれのボタンアイコンを表示します。"
+            ],
+            [
+              "improved",
+              "Las combinaciones se muestran como botones separados, por ejemplo [LB] + [RB].",
+              "Combos are shown as separate buttons, such as [LB] + [RB].",
+              "同時押しは [LB] + [RB] のようにボタンごとに表示されます。"
+            ],
+            [
+              "changed",
+              "Se quitó el freno: su botón ahora es el retrovisor (X en teclado, Y/Triángulo en el mando). Reversa sigue frenando el vehículo.",
+              "Brake was removed: its button is now Rearview (X on keyboard, Y/Triangle on gamepad). Reverse still slows the car.",
+              "ブレーキを廃止し、そのボタンをリアビューに変更しました(キーボードはX、ゲームパッドはY/△)。減速はバックで行えます。"
+            ],
+            [
+              "improved",
+              "Con mando, el entrenamiento, Quick Play, las indicaciones de las definitivas y las pistas de los menús (volver, aceptar, girar...) muestran los iconos de los botones de tu mando en lugar de texto.",
+              "On a gamepad, training, Quick Play, ultimate instructions and menu hints (back, confirm, rotate...) now show your controller's button icons instead of text.",
+              "ゲームパッド使用時、トレーニング、クイックプレイ、アルティメットの操作説明、メニューのヒント(戻る・決定・回転など)に文字ではなく使用中のコントローラーのボタンアイコンが表示されます。"
+            ],
+            [
+              "added",
+              "Nueva opción en Controles para invertir la dirección al ir en reversa.",
+              "New option in Controls to invert steering while reversing.",
+              "操作設定に、バック中のステアリングを反転するオプションを追加しました。"
+            ],
+            [
+              "fixed",
+              "La cámara en tercera persona a pie ya no atraviesa paredes al moverte pegado a ellas.",
+              "The on-foot third-person camera no longer clips through walls while moving close to them.",
+              "徒歩時の三人称カメラが、壁沿いを移動しても壁をすり抜けなくなりました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Menús",
+            "en": "Menus",
+            "ja": "メニュー"
+          },
+          "items": [
+            [
+              "added",
+              "Los paneles de jugador muestran si cada jugador usa teclado y ratón o qué mando usa, también el jugador 2.",
+              "Player panels show whether each player is on keyboard and mouse or which controller they use, including Player 2.",
+              "プレイヤーパネルに、各プレイヤー(プレイヤー2を含む)がキーボード&マウスかどのコントローラーを使っているかが表示されます。"
+            ],
+            [
+              "changed",
+              "Las partidas offline empiezan al instante al pulsar Iniciar partida, sin cuenta regresiva.",
+              "Offline matches now start right away when you press Start Match, with no countdown.",
+              "オフラインの試合は「試合開始」を押すとカウントダウンなしですぐに始まります。"
+            ],
+            [
+              "added",
+              "Los menús y la pausa muestran abajo a la derecha qué botón selecciona y cuál vuelve, con los iconos de tu mando o las teclas del teclado.",
+              "Menus and the pause screen show which button selects and which goes back in the bottom right, with your controller's icons or your keyboard keys.",
+              "メニューとポーズ画面の右下に、決定と戻るのボタンが使用中のコントローラーのアイコンまたはキーボードのキーで表示されます。"
+            ],
+            [
+              "added",
+              "Nuevo sistema de logros con Platino: más de 30 logros por partidas, victorias, combate, pilotos, historia y colección. Al conseguir uno aparece un aviso en pantalla.",
+              "New achievement system with a Platinum: 30+ achievements for matches, wins, combat, drivers, story and collection. A notification pops up whenever you earn one.",
+              "プラチナ付きの新しい実績システム。試合・勝利・戦闘・ドライバー・ストーリー・コレクションにわたる30以上の実績があり、達成すると画面に通知が表示されます。"
+            ],
+            [
+              "added",
+              "Haz clic en tu nombre en el panel del jugador para abrir tu perfil: estadísticas de carrera (partidas, victorias, eliminaciones, daño, MVP y más), tu piloto principal, los pilotos que más usas y tu lista de logros.",
+              "Click your name in the player panel to open your profile: career stats (matches, wins, eliminations, damage, MVPs and more), your main driver, your most played drivers and your achievements list.",
+              "プレイヤーパネルの名前をクリックするとプロフィールが開きます。キャリア統計（試合数・勝利・撃破・ダメージ・MVPなど）、メインドライバー、よく使うドライバー、実績一覧を確認できます。"
+            ],
+            [
+              "fixed",
+              "Al bajar hasta el final en las opciones (como Audio), ya no queda una parte oculta que no se podía alcanzar.",
+              "Scrolling to the bottom of the options (such as Audio) no longer leaves a hidden part you couldn't reach.",
+              "オプション(オーディオなど)を一番下までスクロールしても、見えない部分が残らないよう修正しました。"
+            ],
+            [
+              "improved",
+              "En la selección de personaje, las ranuras de habilidades ahora indican \"Elegir habilidad\".",
+              "On the character select screen, the skill slots now say \"Select Skill\".",
+              "キャラクター選択画面のスキルスロットに「スキルを選択」と表示されるようになりました。"
+            ],
+            [
+              "improved",
+              "El cuadro de habilidades de la selección de personaje y de la sección Pilotos se rediseñó: el texto ya no se corta, se puede desplazar y cada habilidad muestra su tecla, su descripción completa y sus efectos en un recuadro aparte.",
+              "The hero abilities panels on the character select screen and the Drivers section were redesigned: text is no longer cut off, the list scrolls, and each ability shows its key, full description and effects in a separate box.",
+              "キャラクター選択とドライバー画面のアビリティ表示を刷新。文章が途切れなくなり、スクロールでき、各アビリティのキー・詳しい説明・効果が見やすく表示されます。"
+            ],
+            [
+              "improved",
+              "En la sección Pilotos, Zhaak, el Sgt. Briggs y Morrigan ahora tienen sus propias animaciones de reposo y gestos.",
+              "In the Drivers section, Zhaak, Sgt. Briggs and Morrigan now have their own idle animations and gestures.",
+              "ドライバー画面で、ザーク、ブリッグス軍曹、モリガンに専用の待機アニメーションとジェスチャーが付きました。"
+            ],
+            [
+              "fixed",
+              "La cámara de selección de personaje ya no se reinicia al abrirse: queda estable en su posición final.",
+              "The character select camera no longer jumps around when first opened: it stays in its final position.",
+              "キャラクター選択画面を初めて開いたとき、カメラが何度もリセットされず、最終位置で安定します。"
+            ],
+            [
+              "fixed",
+              "La cámara de selección de personaje ya no se mueve de más al abrirla.",
+              "The character select camera no longer jumps around when you first open it.",
+              "キャラ選択のカメラが初回に何度も動かなくなりました。"
+            ],
+            [
+              "fixed",
+              "Con mando puedes abrir skills, skins y habilidades en la selección de personaje, también como jugador 2.",
+              "Open skills, skins and abilities with a gamepad in character select, player 2 included.",
+              "キャラ選択でゲームパッドからスキル、スキン、アビリティを開けるようになりました。プレイヤー2も対応。"
+            ],
+            [
+              "added",
+              "En multijugador local, el jugador 2 puede usar las skins compradas por el jugador 1, también en pantalla dividida.",
+              "In local multiplayer, player 2 can use the skins player 1 has bought, split screen included.",
+              "ローカル対戦で、プレイヤー2もプレイヤー1が購入したスキンを使えます。画面分割にも対応。"
+            ],
+            [
+              "improved",
+              "Con mando, el botón seleccionado se marca con un marco blanco en vez de un recuadro oscuro.",
+              "On a gamepad, the selected button now gets a clean white frame instead of a dark box.",
+              "ゲームパッドで選択中のボタンが、暗い四角ではなく白い枠で表示されます。"
+            ],
+            [
+              "improved",
+              "El artwork del personaje en la selección es más pequeño y queda más abajo.",
+              "The hero artwork in character select is smaller and sits lower.",
+              "キャラ選択のアートを少し小さくして、位置を下げました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Interfaz",
+            "en": "Interface",
+            "ja": "インターフェース"
+          },
+          "items": [
+            [
+              "fixed",
+              "Las barras de vida de los enemigos ya no desaparecen cuando estás muy cerca de ellos.",
+              "Enemy health bars no longer disappear when you get very close to them.",
+              "敵に近づきすぎると敵の体力バーが消える問題を修正しました。"
+            ],
+            [
+              "fixed",
+              "Los segmentos de la barra de vida ahora coinciden con la vida y el escudo extra, y se rellenan correctamente.",
+              "Health bar segments now line up with health and bonus shields, and fill correctly.",
+              "体力バーの区切りが体力と追加シールドに合うようになり、正しく埋まるようになりました。"
+            ],
+            [
+              "improved",
+              "El registro de bajas ahora muestra el icono del ítem, habilidad o arma que eliminó al rival. Si caes al vacío o mueres por el entorno, aparece una calavera junto a la víctima. Tu retrato aparece con borde dorado cuando das una asistencia.",
+              "The kill feed now shows the icon of the item, ability or weapon that got the kill. Falling into the void or dying to the environment shows a skull next to the victim. Your portrait gets a gold border when you assist.",
+              "キルフィードに、倒したアイテム・アビリティ・武器のアイコンが表示されます。落下や環境による死亡では被害者の横にドクロが表示されます。アシストすると自分のアイコンが金色の枠で表示されます。"
+            ],
+            [
+              "fixed",
+              "Al espectear o ver la killcam ya no se queda el retrato de tu personaje en pantalla.",
+              "Your character portrait no longer stays on screen while spectating or watching the killcam.",
+              "観戦中やキルカメラ中に、自分のキャラクターの肖像が画面に残らなくなりました。"
+            ],
+            [
+              "fixed",
+              "Las barras de vida sobre los jugadores ya no se ven por delante de la pantalla de resultados.",
+              "Health bars above players no longer show on top of the results screen.",
+              "リザルト画面の前にプレイヤー頭上の体力バーが表示されなくなりました。"
+            ],
+            [
+              "fixed",
+              "Todas las habilidades que hacen daño ahora marcan el hitmarker.",
+              "Every ability that deals damage now shows the hitmarker.",
+              "ダメージを与えるすべてのアビリティでヒットマーカーが表示されるようになりました。"
+            ],
+            [
+              "fixed",
+              "Durante la cinemática inicial del jefe ya no aparece un cuadro rojo con el texto RAMPAGE.",
+              "The red box with RAMPAGE text no longer shows during the boss intro cinematic.",
+              "ボスのオープニング演出中に、RAMPAGEと書かれた赤い枠が表示されなくなりました。"
+            ],
+            [
+              "fixed",
+              "Las barras de vida sobre los jugadores ya no se ven por delante del menú de pausa ni del marcador.",
+              "Health bars above players no longer show over the pause menu or the scoreboard.",
+              "ポーズメニューやスコアボードの前にプレイヤーの体力バーが表示されなくなりました。"
+            ],
+            [
+              "fixed",
+              "Al eliminar a alguien con una habilidad o definitiva, el registro de bajas muestra el icono de esa habilidad en lugar de una estrella.",
+              "Kills made with an ability or ultimate now show that ability's icon in the kill feed instead of a star.",
+              "アビリティやアルティメットで倒したとき、キルフィードに星ではなくそのアビリティのアイコンが表示されます。"
+            ],
+            [
+              "improved",
+              "La barra de vida de tus aliados en el torneo es azul y muestra la etiqueta ALLY.",
+              "Your allies' health bars in the tournament are blue and show an ALLY tag.",
+              "トーナメントで味方の体力バーが青になり、ALLYタグが表示されます。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Online",
+            "en": "Online",
+            "ja": "オンライン"
+          },
+          "items": [
+            [
+              "changed",
+              "En las salas online, al iniciar la partida todos ven una cuenta regresiva de 5 segundos.",
+              "In online rooms, everyone now sees a 5-second countdown when the host starts the match.",
+              "オンラインルームでホストが試合を開始すると、全員に5秒のカウントダウンが表示されます。"
+            ],
+            [
+              "fixed",
+              "La selección de héroe online ya no muestra una segunda cuenta regresiva grande en el centro de la pantalla.",
+              "Online hero selection no longer shows a second, large countdown in the middle of the screen.",
+              "オンラインのヒーロー選択で、画面中央に2つ目の大きなカウントダウンが表示されなくなりました。"
+            ],
+            [
+              "fixed",
+              "Las habilidades de Zhaak y Morrigan ahora funcionan online: Morrigan revive con su animación completa (también a aliados), y se ven sus almas y su contador.",
+              "Zhaak and Morrigan abilities now work online: Morrigan revives with her full animation (allies too), and her souls and soul counter show up.",
+              "ZhaakとMorriganのアビリティがオンラインで動作するようになりました。Morriganの蘇生は演出付きで味方にも使え、ソウルとカウンターも表示されます。"
+            ],
+            [
+              "fixed",
+              "Los coches atrapados por Zhaak online ya no se pueden conducir y se ven pegados a él sin saltos.",
+              "Cars caught by Zhaak online can no longer be driven and stay smoothly attached to him.",
+              "オンラインでZhaakに捕まった車は操作できなくなり、ガタつかずに彼に追従するようになりました。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Objetos",
+            "en": "Items",
+            "ja": "アイテム"
+          },
+          "items": [
+            [
+              "improved",
+              "La mejora de la ametralladora muestra la retícula y fija a los enemigos: las balas van directo hacia el objetivo marcado.",
+              "The machine gun upgrade now shows the reticle and locks onto enemies: bullets fly straight to the marked target.",
+              "マシンガン強化でレティクルが表示され敵をロックオン。弾はマークした標的へまっすぐ飛びます。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Jefes",
+            "en": "Bosses",
+            "ja": "ボス"
+          },
+          "items": [
+            [
+              "changed",
+              "Paladín: ahora se destruye por partes. Primero una mano, luego la otra y al final el núcleo; solo se puede fijar y dañar la parte marcada.",
+              "Paladin: now taken apart piece by piece. First one hand, then the other, and finally the core; only the marked part can be locked on and damaged.",
+              "パラディン:部位ごとに破壊する方式に変更。まず片手、次にもう片方の手、最後にコアを破壊します。ロックオンとダメージは表示された部位のみ有効です。"
+            ],
+            [
+              "changed",
+              "Paladín: los misiles y proyectiles apenas dañan una mano despierta. Aturdela y bájala al suelo con el agarre del Deadloader, la embestida del Juggernaut o el tornado de Storm para hacerle mucho daño.",
+              "Paladin: missiles and projectiles barely scratch an awake hand. Stun it, then pin it to the ground with Deadloader's shovel, Juggernaut's ram or Storm's tornado to hurt it badly.",
+              "パラディン:ミサイルなどの飛び道具は、動ける状態の手にはほとんど効きません。スタンさせてから、デッドローダーのショベル、ジャガーノートの突進、ストームの竜巻で地面に押さえつけると大ダメージを与えられます。"
+            ],
+            [
+              "added",
+              "Paladín: entre fases entra en modo vigía, flotando con un escudo invulnerable y lanzando rayos. Cada vez se rompe de una forma distinta: destruye a sus cazadores, derriba sus torres de energía o detén al transporte que le lleva energía antes de que lo cure.",
+              "Paladin: between phases it turns sentinel, floating inside an invulnerable shield and firing bolts. Each time the shield breaks differently: destroy its hunters, bring down its energy pylons, or stop the carrier bringing it energy before it heals.",
+              "パラディン:フェーズの合間に見張りモードになり、無敵のシールドに包まれて光線を放ちます。シールドの破り方は毎回異なり、ハンターの撃破、エネルギーパイロンの破壊、回復用エネルギーを運ぶ輸送車の阻止のいずれかが必要です。"
+            ],
+            [
+              "added",
+              "Paladín: con su última mano intenta atrapar tu auto, apretarlo y lanzarlo. Dispárale para soltarte.",
+              "Paladin: its last hand tries to grab your car, crush it and throw it. Shoot it to break free.",
+              "パラディン:最後の手で車をつかみ、握りつぶして投げ飛ばそうとします。撃ち続けて脱出しましょう。"
+            ],
+            [
+              "added",
+              "Paladín: sin manos se arrastra por el suelo con el núcleo expuesto y recibe más daño. Cuando se sobrecarga y suelta vapor, recibe el doble.",
+              "Paladin: without hands it drags itself along the ground with its core exposed and takes more damage. When it overloads and vents, it takes double.",
+              "パラディン:両手を失うとコアがむき出しのまま地面を這い、受けるダメージが増えます。オーバーロード後の排熱中はさらに2倍になります。"
+            ],
+            [
+              "added",
+              "Paladín: casi derrotado, huye volando por la arena. Persíguelo entre rocas que caen y destrúyelo antes de que cargue su explosión final.",
+              "Paladin: when nearly defeated it flees across the arena. Chase it through falling rocks and destroy it before it charges its final blast.",
+              "パラディン:瀕死になるとアリーナを飛んで逃げ回ります。落石をかわしながら追いかけ、最後の大爆発をチャージする前に倒しましょう。"
+            ],
+            [
+              "changed",
+              "Los autos del Paladín tienen más vida y son más listos: mantienen la distancia y flanquean en lugar de embestir, y pegan más suave.",
+              "Paladin's cars have more health and are smarter: they keep their distance and flank instead of ramming, and hit softer.",
+              "パラディンの車は体力が増え、より賢くなりました。体当たりせず距離を保って側面に回り込み、攻撃力は控えめです。"
+            ],
+            [
+              "added",
+              "Paladín: nueva cinemática al derrotarlo, con el núcleo implosionando y su cuerpo estallando en pedazos.",
+              "Paladin: new cinematic when you defeat it, with its core imploding and its body bursting apart.",
+              "パラディン:撃破時に新しいムービーを追加。コアが崩壊し、体が粉々に砕け散ります。"
+            ],
+            [
+              "changed",
+              "Paladín: los golpes de sus manos y las rocas que lanza aturden, y sus rayos te dejan ardiendo.",
+              "Paladin: blows from its hands and the rocks it throws stun you, and its beams set you on fire.",
+              "パラディン:手による攻撃と投げつける岩はスタンを与え、光線は炎上状態にします。"
+            ],
+            [
+              "improved",
+              "Paladín: nueva cinemática de entrada en campo abierto. Un helicóptero de la policía ordena evacuar la zona, con sus palabras en el cuadro de voces del combate, justo antes de que el Paladín emerja de la tierra y lo derribe.",
+              "Paladin: new intro cinematic in the open. A police helicopter orders everyone to evacuate, its words shown in the battle voice-line box, just before Paladin rises from the ground and shoots it down.",
+              "パラディン:開けた場所で始まる新しい登場ムービー。警察ヘリが戦闘中のボイス字幕付きで退避を命じた直後、地中からパラディンが現れヘリを撃ち落とします。"
+            ],
+            [
+              "fixed",
+              "Paladín: el polvo y el humo de sus ataques y cinemáticas se veían como cuadrados blancos; ahora son nubes de polvo.",
+              "Paladin: dust and smoke from its attacks and cinematics showed up as white squares; they are now proper dust clouds.",
+              "パラディン:攻撃やムービーの砂ぼこりや煙が白い四角形で表示される問題を修正し、砂煙として表示されるようにしました。"
+            ],
+            [
+              "changed",
+              "El Torneo ahora es más largo, y la fase final se juega en Dust, el mismo mapa donde luego te espera el Paladín. Vanguard solo entra en el Torneo si ya lo desbloqueaste.",
+              "The Tournament is now longer, and its final phase is played on Dust, the same stage where the Paladin then awaits. Vanguard only appears in the Tournament once you have unlocked it.",
+              "トーナメントが長くなり、最終フェーズは、その後パラディンが待つ同じステージ「ダスト」で行われます。ヴァンガードはアンロック後のみトーナメントに登場します。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Modo foto",
+            "en": "Photo Mode",
+            "ja": "フォトモード"
+          },
+          "items": [
+            [
+              "added",
+              "Nuevo modo foto en el menú de pausa: cámara libre con teclado, ratón o mando, inclinación y zoom.",
+              "New photo mode in the pause menu: a free camera with keyboard, mouse or gamepad, plus tilt and zoom.",
+              "ポーズメニューに新しいフォトモードを追加。キーボード・マウス・ゲームパッドで操作できるフリーカメラで、傾きやズームも調整できます。"
+            ],
+            [
+              "added",
+              "Filtros (Cinematográfico, Noir, Sepia, Retro y más) y ajustes de exposición, color, profundidad de campo con autoenfoque, viñeta, resplandor y grano.",
+              "Filters (Cinematic, Noir, Sepia, Retro and more) plus exposure, color, depth of field with autofocus, vignette, bloom and grain settings.",
+              "フィルター(シネマティック、ノワール、セピア、レトロなど)と、露出・色・オートフォーカス付き被写界深度・ビネット・ブルーム・フィルムグレインの調整を追加。"
+            ],
+            [
+              "added",
+              "Las fotos se guardan sin interfaz hasta 4 veces la resolución de tu pantalla, en PNG o JPG, en la carpeta Imágenes/Rearview, con proporciones 16:9, 21:9, 1:1, 9:16 y más.",
+              "Photos are saved without any interface at up to 4 times your screen resolution, as PNG or JPG, in the Pictures/Rearview folder, with 16:9, 21:9, 1:1, 9:16 and other aspect ratios.",
+              "写真はUIなしで画面解像度の最大4倍、PNGまたはJPGで「ピクチャ/Rearview」フォルダーに保存されます。16:9、21:9、1:1、9:16などのアスペクト比にも対応。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Escenarios",
+            "en": "Stages",
+            "ja": "ステージ"
+          },
+          "items": [
+            [
+              "added",
+              "Hay objetos explosivos: no se rompen al pasar con el coche, solo al recibir disparos o daño, y al estallar sacuden la cámara con una explosión enorme.",
+              "Explosive objects are here: they don't break when you drive through them, only when shot or damaged, and they shake the camera with a huge blast.",
+              "爆発物が登場。車で通っても壊れず、射撃やダメージでのみ爆発し、カメラを揺らす大爆発を起こします。"
+            ],
+            [
+              "improved",
+              "Si rompes las cajas de abajo de una pila, las de arriba caen y se rompen en vez de quedarse flotando.",
+              "If you break the bottom crates of a stack, the ones on top now fall and break instead of floating.",
+              "積まれた箱の下側を壊すと、上の箱が浮いたままにならず落下して壊れます。"
+            ],
+            [
+              "changed",
+              "Nuevos sonidos de impacto al chocar con objetos destructibles.",
+              "New impact sounds when hitting destructible objects.",
+              "破壊可能なオブジェクトに衝突したときの効果音を刷新。"
+            ],
+            [
+              "added",
+              "Las pantallas de la Base Militar ahora son televisores animados con imágenes de Zhaak y Mischief. De vez en cuando emiten una alerta de seguridad en audio 3D; si estás cerca, tu héroe se calla para escucharla y ves los subtítulos en la caja de diálogo.",
+              "The Military Base screens are now animated TVs showing Zhaak and Mischief. Every so often they broadcast a 3D security alert; if you're close, your hero goes quiet to listen and the subtitles appear in the dialogue box.",
+              "ミリタリーベースのスクリーンがアニメーションするテレビになり、ザークとミスチーフを映し出します。ときどき3Dのセキュリティ警報が流れ、近くにいるとヒーローは黙って耳を傾け、会話ボックスに字幕が表示されます。"
+            ],
+            [
+              "added",
+              "Al derrotar al Paladín por primera vez desbloqueas su mapa, Dust, para jugar en Todos contra todos y Duelo por equipos.",
+              "Defeating the Paladin for the first time unlocks his stage, Dust, for Free For All and Team Deathmatch.",
+              "パラディンを初めて倒すと、彼のステージ「ダスト」がアンロックされ、フリーフォーオールとチームデスマッチで遊べます。"
+            ],
+            [
+              "added",
+              "Al desbloquear a Zhaak también se desbloquea el mapa Vanguard para Todos contra todos y Duelo por equipos.",
+              "Unlocking Zhaak also unlocks the Vanguard stage for Free For All and Team Deathmatch.",
+              "ザークをアンロックすると、ステージ「ヴァンガード」もフリーフォーオールとチームデスマッチで解放されます。"
+            ],
+            [
+              "added",
+              "Los objetos destructibles muestran su daño: cada golpe suelta astillas del propio material, se agrietan con brasas encendidas y empiezan a arder en pequeños fuegos antes de romperse.",
+              "Destructible objects now show their damage: every hit chips off shards of their material, they crack with glowing embers and start burning in small fires before breaking.",
+              "破壊可能なオブジェクトがダメージを表示するように。攻撃のたびに素材の破片が飛び散り、残り火の光るひびが広がり、壊れる前に小さな炎が燃え始めます。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "IA",
+            "en": "AI",
+            "ja": "AI"
+          },
+          "items": [
+            [
+              "improved",
+              "Los bots toman mejor las curvas y esquinas, se quedan menos pegados a las paredes y ya no giran sobre su propio eje cuando están lejos: buscan otro camino hacia el rival o el jugador, se acercan al punto alcanzable más cercano si no pueden llegar a él exploran otras zonas del mapa y evitan los pasillos por los que su coche no cabe, rodeando por otro camino.",
+              "Bots take bends and corners better, get stuck on walls less often and no longer spin in place when far away: they look for another way to the rival or the player, get as close as they can when they can't reach them, explore other parts of the map and avoid passages too narrow for their car, going around instead.",
+              "ボットがカーブや角をうまく曲がれるようになり、壁に引っかかりにくくなりました。遠くにいるときにその場で回り続けず、ライバルやプレイヤーへ別の道を探し、到達できない場合は行ける最も近い場所まで近づき、マップの別のエリアも探索します。また、車が通れない狭い通路を避けて回り道をします。"
+            ],
+            [
+              "improved",
+              "Los bots de Morrigan ahora usan sus habilidades: lanzan la lápida a enemigos al frente, usan las cadenas cuando hay enemigos cerca y reviven a aliados caídos.",
+              "Morrigan bots now use their abilities: they throw the tombstone at enemies ahead, use Soul Chains when enemies are close and revive fallen allies.",
+              "モリガンのボットがスキルを使うようになりました。前方の敵に墓石を投げ、近くに敵がいるとソウルチェインを使い、倒れた味方を蘇生します。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Torneo",
+            "en": "Tournament",
+            "ja": "トーナメント"
+          },
+          "items": [
+            [
+              "added",
+              "Después de elegir tu piloto en el Torneo eliges la dificultad en un medidor: la aguja se mueve a la zona elegida y, cuanto más difícil, más tiembla y más humo, llamas y chispas salen del medidor, con efectos de sonido. Una dificultad mayor da más puntos.",
+              "After picking your driver in the Tournament you now choose the difficulty on a gauge: the needle swings to the chosen zone and the harder it gets, the more the gauge shakes and the more smoke, flames and sparks pour out, with sound effects. Higher difficulty earns more points.",
+              "トーナメントでドライバーを選んだあと、メーター上で難易度を選べるようになりました。針が選んだゾーンへ振れ、難しいほどメーターが震え、煙・炎・火花が増え、効果音も鳴ります。難易度が高いほど獲得ポイントも増えます。"
+            ],
+            [
+              "added",
+              "El Torneo ahora da puntos al superar cada fase, según la dificultad, tus eliminaciones y las vidas que te queden. Al perder todas tus vidas puedes gastar puntos para continuar y repetir la fase con todas tus vidas, mientras la cámara gira lentamente alrededor de tu cuerpo; cada continuación cuesta más y la dificultad limita cuántas puedes usar (5 en Easy, 3 en Average, 2 en Hard, 1 en Very Hard).",
+              "The Tournament now awards points for every phase you clear, based on difficulty, your eliminations and the lives you have left. When you lose all your lives you can spend points to continue and replay the phase with full lives while the camera slowly circles your body; each continue costs more and the difficulty limits how many you can use (5 on Easy, 3 on Average, 2 on Hard, 1 on Very Hard).",
+              "トーナメントでフェーズをクリアするたびに、難易度・撃破数・残りライフに応じてポイントがもらえます。ライフを全て失うと、ポイントを使ってコンティニューし、全ライフでフェーズをやり直せます。選ぶ間はカメラが自分の機体の周りをゆっくり回ります。コンティニューのたびに必要ポイントが増え、難易度ごとに回数の上限があります(Easy 5回、Average 3回、Hard 2回、Very Hard 1回)。"
+            ],
+            [
+              "added",
+              "El torneo ahora se puede jugar en cooperativo con 2 jugadores en pantalla dividida: ganan o pierden juntos.",
+              "The tournament can now be played co-op with 2 players on split screen: you win or lose together.",
+              "トーナメントを画面分割の2人協力で遊べるようになりました。勝敗は2人共通です。"
+            ],
+            [
+              "fixed",
+              "El selector de dificultad del torneo ahora aparece sobre la selección de piloto con el fondo desenfocado, y Esc o B te devuelven a elegir piloto en vez de abrir la pausa.",
+              "The tournament difficulty picker now appears over driver selection with a blurred background, and Esc or B take you back to picking a driver instead of opening the pause menu.",
+              "トーナメントの難易度選択がドライバー選択画面の上にぼかし背景で表示されるようになり、EscやBでポーズではなくドライバー選択に戻れるようになりました。"
+            ],
+            [
+              "fixed",
+              "Al morir en el torneo siempre aparece la pantalla de Continuar, no la de Revancha.",
+              "Dying in the tournament now always shows the Continue prompt instead of the Rematch screen.",
+              "トーナメントで敗北すると、常にリマッチ画面ではなくコンティニュー画面が表示されます。"
+            ],
+            [
+              "improved",
+              "Al continuar, los puntos se descuentan con una animación.",
+              "Continuing now plays an animation that drains your points.",
+              "コンティニュー時にポイントが減っていくアニメーションが再生されます。"
+            ],
+            [
+              "added",
+              "Nuevo botón de Opciones del torneo en la selección de héroe: activa Bot Aliado para pelear con un bot de tu lado. Su habilidad depende de la dificultad elegida.",
+              "New Tournament Options button on hero selection: turn on Bot Ally to fight alongside a bot. Its skill depends on the difficulty you pick.",
+              "ヒーロー選択にトーナメントオプションを追加。ボットアライを有効にすると味方のボットと戦えます。強さは選んだ難易度で決まります。"
+            ],
+            [
+              "fixed",
+              "En el torneo ya no se puede dañar a los aliados.",
+              "Allies can no longer be damaged in the tournament.",
+              "トーナメントで味方にダメージを与えられなくなりました。"
+            ],
+            [
+              "improved",
+              "Las opciones del torneo ahora son un botón de tuerca arriba a la derecha, y con Bot Aliado puedes elegir el héroe de tu aliado, que aparece junto a ti en la selección.",
+              "Tournament options are now a gear button at the top right, and with Bot Ally you can choose your ally's hero, shown beside you on the selection screen.",
+              "トーナメントオプションが右上の歯車ボタンになり、ボットアライを使うと味方のヒーローを選べて、選択画面で隣に表示されます。"
+            ],
+            [
+              "fixed",
+              "Bot Aliado ahora empieza desactivado, puedes elegir como aliado el mismo héroe que usas, y el menú de opciones usa el mismo estilo y fuentes del juego.",
+              "Bot Ally now starts off, you can pick the same hero you play as your ally, and the options menu uses the game's own style and fonts.",
+              "ボットアライは最初はオフになり、自分と同じヒーローを味方に選べるようになり、オプションメニューはゲームと同じスタイルとフォントになりました。"
+            ],
+            [
+              "fixed",
+              "Tu aliado bot ya no usa la skin que llevas puesta.",
+              "Your bot ally no longer wears the skin you equipped.",
+              "ボットの味方があなたのスキンを着なくなりました。"
+            ],
+            [
+              "fixed",
+              "En pantalla dividida con aliado bot, el jugador 1 queda en el centro.",
+              "In split screen with a bot ally, player 1 now stands in the middle.",
+              "画面分割でボット味方がいる時、プレイヤー1が中央に立ちます。"
+            ],
+            [
+              "fixed",
+              "En el torneo cooperativo, si ganan, los dos jugadores ven WIN.",
+              "In co-op tournament, if you win, both players see WIN.",
+              "協力トーナメントで勝つと、両プレイヤーにWINが表示されます。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Selección de héroe",
+            "en": "Hero selection",
+            "ja": "ヒーロー選択"
+          },
+          "items": [
+            [
+              "improved",
+              "Nueva pantalla de selección de héroe común a todos los modos: tu héroe aparece de pie junto a su vehículo en un garaje, con su retrato en una tarjeta inclinada detrás y un panel nuevo de habilidades, estadísticas y aspecto; en equipo o en pantalla dividida tus compañeros aparecen en fila con la elección de cada uno.",
+              "New hero selection screen shared by every mode: your hero stands beside their vehicle in a garage, with their portrait on a slanted card behind and a redesigned skills, stats and skin panel; in team games or split screen your teammates line up with each one's pick.",
+              "すべてのモードで共通の新しいヒーロー選択画面：ガレージでヒーローが乗り物の横に立ち、背後の斜めのカードに肖像が表示され、スキル・ステータス・スキンのパネルも一新されました。チーム戦や画面分割では、仲間もそれぞれの選択とともに並びます。"
+            ],
+            [
+              "changed",
+              "En partidas locales de 2 jugadores, la selección de héroe ya no divide la pantalla: ambos eligen a la vez en la misma pantalla, con marcadores P1 (azul) y P2 (rojo), y sus héroes aparecen juntos.",
+              "In 2-player local matches, hero selection no longer splits the screen: both players pick at the same time on one shared screen, with P1 (blue) and P2 (red) markers, and their heroes stand together.",
+              "ローカル2人プレイのヒーロー選択は画面分割をやめ、1つの画面で同時に選べます（P1は青、P2は赤のマーカー）。両者のヒーローが並んで表示されます。"
+            ],
+            [
+              "added",
+              "En equipo, tu escuadrón posa junto frente a sus vehículos, con el nombre y el retrato de cada integrante sobre su cabeza.",
+              "In team modes your squad poses together in front of their vehicles, with each member's name and portrait above their head.",
+              "チーム戦では、仲間が乗り物の前に並んでポーズを取り、それぞれの頭上に名前と肖像が表示されます。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Bots",
+            "en": "Bots",
+            "ja": "ボット"
+          },
+          "items": [
+            [
+              "changed",
+              "Los bots disparan más despacio y sus habilidades tardan más en recargarse, sobre todo en dificultades bajas.",
+              "Bots now fire more slowly and their abilities take longer to recharge, especially on lower difficulties.",
+              "ボットの射撃速度が下がり、アビリティの再使用までの時間が長くなりました(特に低難易度)。"
+            ],
+            [
+              "fixed",
+              "Los disparos de la ametralladora de los bots ya no se desvían solos hacia su objetivo: salen rectos, como los del jugador.",
+              "Bot machine gun bullets no longer curve towards their target: they fire straight, like the player's.",
+              "ボットのマシンガンの弾が自動で目標に向かわなくなり、プレイヤーと同じくまっすぐ飛びます。"
+            ],
+            [
+              "fixed",
+              "Los misiles del Sixpack de un bot solo te persiguen si el bot te está mirando; si te da la espalda, salen rectos.",
+              "A bot's Sixpack missiles only chase you if the bot is facing you; if it has its back to you, they fly straight.",
+              "ボットのシックスパックのミサイルは、ボットがこちらを向いているときだけ追尾します。背を向けている場合はまっすぐ飛びます。"
+            ]
+          ]
+        },
+        {
+          "heading": {
+            "es": "Combate",
+            "en": "Combat",
+            "ja": "戦闘"
+          },
+          "items": [
+            [
+              "fixed",
+              "El detector de enemigos ya no marca a tu aliado, ni al compañero de pantalla dividida ni al bot aliado.",
+              "The enemy detector no longer marks your ally, whether a split-screen partner or the ally bot.",
+              "敵検出が、画面分割の相方やボットの味方をロックオンしなくなりました。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.35",
       "version": "0.9.35",
       "date": "2026-11-28",
