@@ -89,6 +89,10 @@ const { pending, changes } = readPending(opts.pending);
 if (opts['clear-only']) { clearPending(opts.pending, pending); console.log('Registro pendiente vaciado.'); process.exit(0); }
 if (!changes.length) fail('No hay cambios pendientes que publicar.');
 const groups = groupChanges(changes);
+const words = text => text.trim().split(/\s+/).length;
+const tooLong = changes.filter(c => words(c.es) > 30);
+if (changes.length > 45) console.warn(`AVISO: ${changes.length} cambios; las reglas de Rearview/CLAUDE.md piden 45 como maximo. Conviene consolidarlos antes de publicar.`);
+if (tooLong.length) console.warn(`AVISO: ${tooLong.length} cambios pasan de 30 palabras, por ejemplo: "${tooLong[0].es.slice(0, 80)}..."`);
 const version = (opts.version || '').replace(/^v/, '');
 const title = localized(pending.title) ? pending.title : { es: `Rearview ${version}`, en: `Rearview ${version}`, ja: `Rearview ${version}` };
 const summary = localized(pending.summary) ? pending.summary : fallbackSummary(groups);
