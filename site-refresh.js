@@ -69,6 +69,8 @@
             reveals.forEach(element => observer.observe(element));
         } else reveals.forEach(show);
     }
+    const downloadButton = document.querySelector('#download-launcher'), downloadNotice = document.querySelector('#download-notice');
+    if (downloadButton && downloadNotice) downloadButton.addEventListener('click', () => { downloadNotice.hidden = false; downloadNotice.classList.add('is-shown'); });
     document.querySelectorAll('.driver-card').forEach(card => {
         card.setAttribute('role','button'); card.tabIndex = 0; card.setAttribute('aria-label', card.dataset.name || 'Driver');
         card.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); card.click(); } });
